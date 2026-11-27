@@ -1,0 +1,38 @@
+{
+  "chosenPreset": 3,
+  "apiPreset": -1,
+  "loadedPresets": [
+    {
+      "skin": {
+        "skin_name": "2049512441",
+        "model": "classic",
+        "type": "skinshuffle:config"
+      },
+      "name": "Unnamed Preset (Copy)"
+    },
+    {
+      "skin": {
+        "skin_name": "907329754",
+        "model": "default",
+        "type": "skinshuffle:config"
+      },
+      "name": "Unnamed Preset"
+    },
+    {
+      "skin": {
+        "skin_name": "462667254",
+        "model": "SLIM",
+        "type": "skinshuffle:config"
+      },
+      "name": "Unnamed Preset"
+    },
+    {
+      "skin": {
+        "skin_name": "1806937461",
+        "model": "WIDE",
+        "type": "skinshuffle:config"
+      },
+      "name": "Unnamed Preset"
+    }
+  ]
+}

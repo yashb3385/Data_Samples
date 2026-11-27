@@ -1,0 +1,12 @@
+{
+  "profile": "default",
+  "optimisations": {},
+  "bench": {
+    "gpuTimers": false,
+    "passTimers": false
+  },
+  "shaders": {
+    "enabled": true,
+    "pack": "ComplementaryUnbound_r5.9.3.zip"
+  }
+}

@@ -1,0 +1,1 @@
+{"fileSize":41659,"lastModifiedMillis":1795446525708,"mod":{"jarName":"crawl-mc26.3-fabric-0.15.0.jar","modId":"crawl","name":"Crawl","version":"0.15.0","mixinConfigs":["crawl.client.mixins.json","crawl.compat.nea.mixins.json","crawl.compat.fpm.mixins.json","crawl.mixins.json"],"jarJarMods":[],"curseForgeHash":3131041208,"modrinthHash":"8eb4e671b8d6d574feb1d697ae07e86dea152172"}}

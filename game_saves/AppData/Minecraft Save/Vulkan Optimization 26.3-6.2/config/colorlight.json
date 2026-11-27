@@ -1,0 +1,1121 @@
+{
+  "ENABLE": false,
+  "lightRangeBlocks": 12,
+  "SMOOTH_LIGHTING": true,
+  "TINT_GAMMA": 0.75,
+  "PROPAGATION_MODE": "colorlight:grid",
+  "DYNAMIC_PROPAGATION": "colorlight:smooth",
+  "GPU_PIPELINE": true,
+  "GPU_LIGHT_SECTIONS": 576,
+  "BRIGHTNESS_WEIGHT": 100,
+  "LOCAL_WEIGHT": 100,
+  "REGION_WEIGHT": 0,
+  "ALPHA_WEIGHT": 0,
+  "ANOMALY_WEIGHT": 100,
+  "SATURATION_WEIGHT": 100,
+  "GLOWCOLORSCORE_WEIGHT": 100,
+  "WHITEPENALTY_WEIGHT": 100,
+  "ENTITY_TRACKING_ENABLED": true,
+  "ENTITY_CHECK_FOLLOW_RENDER_DISTANCE": true,
+  "ENTITY_CHECK_RADIUS_CHUNKS": 12,
+  "CREATE_CONTRAPTION_LIGHT": true,
+  "SABLE_CROSS_LIGHT": true,
+  "SABLE_LIGHT_RANGE_BLOCKS": 15,
+  "SABLE_SUBLEVEL_LIGHT": true,
+  "SABLE_PROPAGATION": "",
+  "VOXY_LIGHT": true,
+  "DH_LIGHT": true,
+  "userOverrides": [],
+  "blocks": [
+    {
+      "block": "minecraft:lava",
+      "r": 248,
+      "g": 167,
+      "b": 44,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:brown_mushroom",
+      "r": 215,
+      "g": 182,
+      "b": 128,
+      "light": 1,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:torch",
+      "r": 255,
+      "g": 216,
+      "b": 89,
+      "light": 14,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:wall_torch",
+      "r": 255,
+      "g": 216,
+      "b": 89,
+      "light": 14,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:fire",
+      "r": 246,
+      "g": 211,
+      "b": 32,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:soul_fire",
+      "r": 87,
+      "g": 244,
+      "b": 249,
+      "light": 10,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:furnace",
+      "r": 255,
+      "g": 216,
+      "b": 0,
+      "light": 13,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:redstone_ore",
+      "r": 247,
+      "g": 28,
+      "b": 28,
+      "light": 9,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:deepslate_redstone_ore",
+      "r": 255,
+      "g": 91,
+      "b": 89,
+      "light": 9,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:redstone_torch",
+      "r": 255,
+      "g": 215,
+      "b": 215,
+      "light": 7,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:redstone_wall_torch",
+      "r": 255,
+      "g": 215,
+      "b": 215,
+      "light": 7,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:soul_torch",
+      "r": 50,
+      "g": 232,
+      "b": 238,
+      "light": 10,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:soul_wall_torch",
+      "r": 50,
+      "g": 232,
+      "b": 238,
+      "light": 10,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:copper_torch",
+      "r": 125,
+      "g": 238,
+      "b": 50,
+      "light": 14,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:copper_wall_torch",
+      "r": 125,
+      "g": 238,
+      "b": 50,
+      "light": 14,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:glowstone",
+      "r": 255,
+      "g": 236,
+      "b": 144,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:nether_portal",
+      "r": 233,
+      "g": 122,
+      "b": 253,
+      "light": 11,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:jack_o_lantern",
+      "r": 255,
+      "g": 225,
+      "b": 86,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:glow_lichen",
+      "r": 191,
+      "g": 192,
+      "b": 153,
+      "light": 7,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:enchanting_table",
+      "r": 74,
+      "g": 237,
+      "b": 217,
+      "light": 7,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:brewing_stand",
+      "r": 242,
+      "g": 225,
+      "b": 45,
+      "light": 1,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:lava_cauldron",
+      "r": 248,
+      "g": 167,
+      "b": 44,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:end_portal",
+      "r": 58,
+      "g": 35,
+      "b": 87,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:end_portal_frame",
+      "r": 254,
+      "g": 254,
+      "b": 192,
+      "light": 1,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:dragon_egg",
+      "r": 72,
+      "g": 0,
+      "b": 82,
+      "light": 1,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:redstone_lamp",
+      "r": 230,
+      "g": 153,
+      "b": 74,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:ender_chest",
+      "r": 58,
+      "g": 35,
+      "b": 87,
+      "light": 7,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:beacon",
+      "r": 214,
+      "g": 255,
+      "b": 254,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:light",
+      "r": 248,
+      "g": 201,
+      "b": 83,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:sea_lantern",
+      "r": 236,
+      "g": 253,
+      "b": 229,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:end_rod",
+      "r": 177,
+      "g": 177,
+      "b": 177,
+      "light": 14,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:end_gateway",
+      "r": 58,
+      "g": 35,
+      "b": 87,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:magma_block",
+      "r": 255,
+      "g": 179,
+      "b": 56,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:sea_pickle",
+      "r": 216,
+      "g": 255,
+      "b": 214,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:conduit",
+      "r": 196,
+      "g": 189,
+      "b": 181,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:smoker",
+      "r": 255,
+      "g": 216,
+      "b": 0,
+      "light": 13,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:blast_furnace",
+      "r": 240,
+      "g": 162,
+      "b": 66,
+      "light": 13,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:lantern",
+      "r": 255,
+      "g": 255,
+      "b": 213,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:soul_lantern",
+      "r": 116,
+      "g": 241,
+      "b": 245,
+      "light": 10,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:copper_lantern",
+      "r": 177,
+      "g": 255,
+      "b": 123,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:exposed_copper_lantern",
+      "r": 177,
+      "g": 255,
+      "b": 123,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:weathered_copper_lantern",
+      "r": 177,
+      "g": 255,
+      "b": 123,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:oxidized_copper_lantern",
+      "r": 177,
+      "g": 255,
+      "b": 123,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:waxed_copper_lantern",
+      "r": 177,
+      "g": 255,
+      "b": 123,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:waxed_exposed_copper_lantern",
+      "r": 177,
+      "g": 255,
+      "b": 123,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:waxed_weathered_copper_lantern",
+      "r": 177,
+      "g": 255,
+      "b": 123,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:waxed_oxidized_copper_lantern",
+      "r": 177,
+      "g": 255,
+      "b": 123,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:campfire",
+      "r": 246,
+      "g": 211,
+      "b": 32,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:soul_campfire",
+      "r": 87,
+      "g": 244,
+      "b": 249,
+      "light": 10,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:shroomlight",
+      "r": 253,
+      "g": 244,
+      "b": 180,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:crying_obsidian",
+      "r": 184,
+      "g": 24,
+      "b": 238,
+      "light": 10,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:respawn_anchor",
+      "r": 255,
+      "g": 228,
+      "b": 107,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:candle",
+      "r": 250,
+      "g": 218,
+      "b": 163,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:white_candle",
+      "r": 251,
+      "g": 242,
+      "b": 194,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:orange_candle",
+      "r": 255,
+      "g": 166,
+      "b": 43,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:magenta_candle",
+      "r": 218,
+      "g": 90,
+      "b": 182,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:light_blue_candle",
+      "r": 84,
+      "g": 209,
+      "b": 228,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:yellow_candle",
+      "r": 250,
+      "g": 235,
+      "b": 110,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:lime_candle",
+      "r": 162,
+      "g": 213,
+      "b": 40,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:pink_candle",
+      "r": 250,
+      "g": 160,
+      "b": 159,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:gray_candle",
+      "r": 160,
+      "g": 170,
+      "b": 132,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:light_gray_candle",
+      "r": 192,
+      "g": 186,
+      "b": 149,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:cyan_candle",
+      "r": 40,
+      "g": 184,
+      "b": 150,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:purple_candle",
+      "r": 106,
+      "g": 36,
+      "b": 164,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:blue_candle",
+      "r": 66,
+      "g": 95,
+      "b": 226,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:brown_candle",
+      "r": 209,
+      "g": 136,
+      "b": 62,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:green_candle",
+      "r": 128,
+      "g": 131,
+      "b": 19,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:red_candle",
+      "r": 232,
+      "g": 80,
+      "b": 44,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:black_candle",
+      "r": 89,
+      "g": 60,
+      "b": 72,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:white_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:orange_candle_cake",
+      "r": 255,
+      "g": 166,
+      "b": 43,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:magenta_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:light_blue_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:yellow_candle_cake",
+      "r": 250,
+      "g": 235,
+      "b": 110,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:lime_candle_cake",
+      "r": 162,
+      "g": 213,
+      "b": 40,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:pink_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:gray_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:light_gray_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:cyan_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:purple_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:blue_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:brown_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:green_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:red_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:black_candle_cake",
+      "r": 232,
+      "g": 53,
+      "b": 53,
+      "light": 3,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:amethyst_cluster",
+      "r": 200,
+      "g": 144,
+      "b": 240,
+      "light": 5,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:large_amethyst_bud",
+      "r": 200,
+      "g": 144,
+      "b": 240,
+      "light": 4,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:medium_amethyst_bud",
+      "r": 200,
+      "g": 144,
+      "b": 240,
+      "light": 2,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:small_amethyst_bud",
+      "r": 200,
+      "g": 144,
+      "b": 240,
+      "light": 1,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:sculk_sensor",
+      "r": 41,
+      "g": 223,
+      "b": 235,
+      "light": 1,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:calibrated_sculk_sensor",
+      "r": 41,
+      "g": 223,
+      "b": 235,
+      "light": 1,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:sculk_catalyst",
+      "r": 41,
+      "g": 223,
+      "b": 235,
+      "light": 6,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:copper_bulb",
+      "r": 255,
+      "g": 247,
+      "b": 210,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:exposed_copper_bulb",
+      "r": 255,
+      "g": 225,
+      "b": 169,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:weathered_copper_bulb",
+      "r": 245,
+      "g": 208,
+      "b": 122,
+      "light": 8,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:oxidized_copper_bulb",
+      "r": 230,
+      "g": 180,
+      "b": 80,
+      "light": 4,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:waxed_copper_bulb",
+      "r": 255,
+      "g": 247,
+      "b": 210,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:waxed_exposed_copper_bulb",
+      "r": 255,
+      "g": 225,
+      "b": 169,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:waxed_weathered_copper_bulb",
+      "r": 245,
+      "g": 208,
+      "b": 122,
+      "light": 8,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:waxed_oxidized_copper_bulb",
+      "r": 230,
+      "g": 180,
+      "b": 80,
+      "light": 4,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:cave_vines",
+      "r": 235,
+      "g": 154,
+      "b": 49,
+      "light": 14,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:cave_vines_plant",
+      "r": 235,
+      "g": 154,
+      "b": 49,
+      "light": 14,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:ochre_froglight",
+      "r": 233,
+      "g": 206,
+      "b": 134,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:verdant_froglight",
+      "r": 160,
+      "g": 211,
+      "b": 155,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:pearlescent_froglight",
+      "r": 212,
+      "g": 191,
+      "b": 200,
+      "light": 15,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:trial_spawner",
+      "r": 51,
+      "g": 255,
+      "b": 255,
+      "light": 8,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:vault",
+      "r": 255,
+      "g": 153,
+      "b": 81,
+      "light": 12,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    },
+    {
+      "block": "minecraft:firefly_bush",
+      "r": 255,
+      "g": 255,
+      "b": 225,
+      "light": 2,
+      "enable": true,
+      "edit": false,
+      "propagation": ""
+    }
+  ]
+}

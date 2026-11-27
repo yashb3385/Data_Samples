@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "upscaleMode": "SHARP",
+  "resolutionPreset": "ULTRA_QUALITY",
+  "manualScale": false,
+  "scalePercent": 70
+}

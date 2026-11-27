@@ -1,0 +1,256 @@
+[00:00:57] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:01:23] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:01:41] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[00:01:58] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:02:14] [Render thread/INFO]: Loaded 270 advancements
+[00:02:14] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[00:02:14] [Render thread/INFO]: Loaded 269 advancements
+[00:05:12] [Render thread/INFO]: Resizing maxCacheSize, total sections * 2 (2352) is higher than current limit 1024. New size is 2352
+[00:05:12] [Render thread/INFO]: Resizing Dynamic Transforms UBO, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[00:05:13] [Render thread/INFO]: Resizing Dynamic Transforms UBO, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[00:05:13] [Render thread/INFO]: Resizing Dynamic Transforms UBO, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[00:05:14] [Render thread/INFO]: Resizing Dynamic Transforms UBO, capacity limit of 256 reached during a single frame. New capacity will be 512.
+[00:07:57] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:08:13] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:08:55] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:10:34] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:12:06] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:13:37] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:14:13] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:14:24] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:15:05] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:15:31] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:16:13] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:17:22] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:17:39] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:19:14] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:19:43] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:20:00] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:20:14] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:21:07] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:21:15] [Render thread/INFO]: Loaded 270 advancements
+[00:21:15] [Render thread/INFO]: Loaded 270 advancements
+[00:21:15] [Render thread/INFO]: Loaded 270 advancements
+[00:21:16] [Render thread/INFO]: Loaded 270 advancements
+[00:21:16] [Render thread/INFO]: Loaded 271 advancements
+[00:21:16] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_super_high
+[00:21:16] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[00:21:16] [Render thread/WARN]: Told to remove advancement vanilla_refresh:player/fall_super_high but I don't know what that is
+[00:21:16] [Render thread/INFO]: Loaded 269 advancements
+[00:22:02] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:22:14] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:23:00] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:23:10] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:23:21] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:24:21] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:24:40] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:24:53] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:25:46] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:25:59] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:26:22] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:26:38] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:27:31] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:28:02] [Render thread/INFO]: Loaded 270 advancements
+[00:28:02] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[00:28:02] [Render thread/INFO]: Loaded 269 advancements
+[00:28:08] [Render thread/INFO]: Loaded 270 advancements
+[00:28:08] [Render thread/INFO]: Loaded 270 advancements
+[00:28:09] [Render thread/INFO]: Loaded 270 advancements
+[00:28:09] [Render thread/INFO]: Loaded 270 advancements
+[00:28:09] [Render thread/INFO]: Loaded 271 advancements
+[00:28:09] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_super_high
+[00:28:09] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[00:28:09] [Render thread/WARN]: Told to remove advancement vanilla_refresh:player/fall_super_high but I don't know what that is
+[00:28:09] [Render thread/INFO]: Loaded 269 advancements
+[00:32:06] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:33:56] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:33:57] [Render thread/INFO]: Loaded 270 advancements
+[00:33:58] [Render thread/INFO]: Loaded 270 advancements
+[00:33:58] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[00:33:58] [Render thread/INFO]: Loaded 269 advancements
+[00:34:31] [Render thread/INFO]: Loaded 270 advancements
+[00:34:31] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[00:34:31] [Render thread/INFO]: Loaded 269 advancements
+[00:35:09] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[00:35:10] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:35:24] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:35:52] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:36:02] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:36:28] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:36:41] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:38:26] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:41:50] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:42:01] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:42:34] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:42:47] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:46:31] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:46:43] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:47:03] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:47:40] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:51:06] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:51:36] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:52:51] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:55:51] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:56:38] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[00:58:18] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:00:11] [Render thread/INFO]: Loaded 270 advancements
+[01:00:11] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[01:00:11] [Render thread/INFO]: Loaded 269 advancements
+[01:02:06] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[01:02:07] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[01:05:13] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:09:27] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:10:12] [Render thread/INFO]: Loaded 270 advancements
+[01:10:12] [Render thread/INFO]: Loaded 270 advancements
+[01:10:13] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[01:10:13] [Render thread/INFO]: Loaded 269 advancements
+[01:10:50] [Render thread/INFO]: [System] [CHAT] [Debug]: Unable to open game mode switcher; no permission
+[01:10:56] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:12:27] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:13:20] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:13:40] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:14:30] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:15:43] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[01:15:44] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[01:17:43] [Render thread/INFO]: Loaded 270 advancements
+[01:17:43] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[01:17:43] [Render thread/INFO]: Loaded 269 advancements
+[01:21:12] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:22:08] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:22:11] [Render thread/INFO]: Loaded 270 advancements
+[01:22:12] [Render thread/INFO]: Loaded 270 advancements
+[01:22:12] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[01:22:12] [Render thread/INFO]: Loaded 269 advancements
+[01:22:30] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:28:23] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:31:18] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[01:31:29] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:31:33] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[01:31:40] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:31:54] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:34:51] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:35:18] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:37:33] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:38:45] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:39:00] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:39:22] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:41:53] [Render thread/INFO]: Loaded 270 advancements
+[01:41:54] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[01:41:54] [Render thread/INFO]: Loaded 269 advancements
+[01:42:01] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:42:46] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:43:28] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[01:43:28] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[01:44:42] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:45:23] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:45:42] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:49:00] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:49:20] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:50:24] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:52:17] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:53:11] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:55:17] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:55:47] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[01:56:15] [Render thread/INFO]: Loaded 270 advancements
+[01:56:15] [Render thread/INFO]: Loaded 270 advancements
+[01:56:15] [Render thread/INFO]: Loaded 270 advancements
+[01:56:15] [Render thread/INFO]: Loaded 270 advancements
+[01:56:15] [Render thread/INFO]: Loaded 271 advancements
+[01:56:16] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_super_high
+[01:56:16] [Render thread/INFO]: Forgot about advancement vanilla_refresh:player/fall_high
+[01:56:16] [Render thread/WARN]: Told to remove advancement vanilla_refresh:player/fall_super_high but I don't know what that is
+[01:56:16] [Render thread/INFO]: Loaded 269 advancements
+[01:57:52] [Render thread/INFO]: Loaded 270 advancements
+[01:59:16] [Render thread/INFO]: Loaded 271 advancements
+[02:01:42] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:01:53] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:03:26] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:04:30] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[02:04:30] [Render thread/ERROR]: Deleting stream buffers: Invalid operation.
+[02:05:09] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:05:39] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:07:56] [Render thread/INFO]: Found unifont_all_no_pua-17.0.01.hex, loading
+[02:07:56] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:11:20] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:11:27] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2115ms or 42 ticks behind
+[02:12:15] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:12:47] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:13:34] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:13:50] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:13:53] [Server thread/INFO]: Tree reached max size of 100
+[02:13:54] [Server thread/INFO]: Tree reached max size of 100
+[02:13:55] [Server thread/INFO]: Tree reached max size of 100
+[02:13:56] [Server thread/INFO]: Tree reached max size of 100
+[02:13:57] [Server thread/INFO]: Tree reached max size of 100
+[02:13:58] [Server thread/INFO]: Tree reached max size of 100
+[02:13:59] [Server thread/INFO]: Tree reached max size of 100
+[02:14:00] [Server thread/INFO]: Tree reached max size of 100
+[02:14:03] [Render thread/INFO]: Loaded 272 advancements
+[02:14:36] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:15:02] [Server thread/INFO]: Player GenTech2385 standing on air - force-sending blocks below
+[02:15:32] [Server thread/INFO]: Saving and pausing game...
+[02:15:32] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Mist Village]'/minecraft:overworld
+[02:15:32] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Mist Village]'/minecraft:the_end
+[02:15:32] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Mist Village]'/minecraft:the_nether
+[02:15:33] [Netty Local IO #1/INFO]: Disconnected from server, resetting proxy config values
+[02:15:33] [Netty Local IO #2/INFO]: Player [GenTech2385] disconnected.
+[02:15:33] [Server thread/INFO]: GenTech2385 lost connection: Disconnected
+[02:15:33] [Server thread/INFO]: System chat: GenTech2385 left the game
+[02:15:33] [DH-Request Module Ticker [minecraft:overworld] Thread[0]/INFO]: Closing world gen queue
+[02:15:33] [Server thread/INFO]: Stopping singleplayer server as player logged out
+[02:15:33] [DH-Request Module Ticker [minecraft:overworld] Thread[0]/INFO]: Closing WorldGenerationQueue...
+[02:15:33] [DH-Request Module Ticker [minecraft:overworld] Thread[0]/INFO]: Shutting down world generator thread pool...
+[02:15:33] [DH-Request Module Ticker [minecraft:overworld] Thread[0]/INFO]: World generator thread pool shutdown with [0] incomplete tasks.
+[02:15:33] [DH-Request Module Ticker [minecraft:overworld] Thread[0]/INFO]: Finished closing WorldGenerationQueue
+[02:15:33] [Server thread/INFO]: Stopping server
+[02:15:33] [Server thread/INFO]: Saving players
+[02:15:33] [Server thread/INFO]: Saving worlds
+[02:15:33] [Server thread/INFO]: ServerLevel[Mist Village]/minecraft:overworld: waiting for 3640 chunks to unload
+[02:15:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Mist Village]'/minecraft:overworld
+[02:15:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Mist Village]'/minecraft:the_end
+[02:15:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Mist Village]'/minecraft:the_nether
+[02:15:33] [Server thread/INFO]: Unloading level DhClientServerLevel{overworld_0pvr665g5mpgc@minecraft:overworld}
+[02:15:33] [Server thread/INFO]: Closed DHLevel for [Wrapped{ServerLevel[Mist Village]@minecraft:overworld}].
+[02:15:33] [Server thread/INFO]: Closed DhClientServerLevel for Wrapped{ServerLevel[Mist Village]@minecraft:overworld}
+[02:15:36] [Render thread/INFO]: Client on ClientOnly mode disconnecting.
+[02:15:36] [level shutdown/INFO]: Closed DHLevel for [Wrapped{ServerLevel[Mist Village]@minecraft:overworld}].
+[02:15:36] [level shutdown/INFO]: Closed DhClientServerLevel for Wrapped{ServerLevel[Mist Village]@minecraft:overworld}
+[02:15:36] [level shutdown/INFO]: Closed DHLevel for [Wrapped{ServerLevel[Mist Village]@minecraft:the_nether}].
+[02:15:36] [level shutdown/INFO]: Closed DhClientServerLevel for Wrapped{ServerLevel[Mist Village]@minecraft:the_nether}
+[02:15:36] [level shutdown/INFO]: Closed DHLevel for [Wrapped{ServerLevel[Mist Village]@minecraft:the_end}].
+[02:15:36] [level shutdown/INFO]: Closed DhClientServerLevel for Wrapped{ServerLevel[Mist Village]@minecraft:the_end}
+[02:15:36] [Render thread/INFO]: Closed DhWorld of type [CLIENT_SERVER].
+[02:15:36] [level shutdown/INFO]: Closed DHLevel for [Wrapped{ServerLevel[Mist Village]@minecraft:the_nether}].
+[02:15:36] [level shutdown/INFO]: Closed DhClientServerLevel for Wrapped{ServerLevel[Mist Village]@minecraft:the_nether}
+[02:15:36] [level shutdown/INFO]: Closed DHLevel for [Wrapped{ServerLevel[Mist Village]@minecraft:the_end}].
+[02:15:36] [level shutdown/INFO]: Closed DhClientServerLevel for Wrapped{ServerLevel[Mist Village]@minecraft:the_end}
+[02:15:36] [Render thread/INFO]: Closed DhWorld of type [CLIENT_SERVER].
+[02:15:36] [Render thread/INFO]: Closed DhWorld of type [CLIENT_SERVER].
+[02:15:36] [level shutdown/INFO]: Closed DHLevel for [Wrapped{ServerLevel[Mist Village]@minecraft:the_nether}].
+[02:15:36] [level shutdown/INFO]: Closed DhClientServerLevel for Wrapped{ServerLevel[Mist Village]@minecraft:the_nether}
+[02:15:36] [level shutdown/INFO]: Closed DHLevel for [Wrapped{ServerLevel[Mist Village]@minecraft:the_end}].
+[02:15:36] [level shutdown/INFO]: Closed DhClientServerLevel for Wrapped{ServerLevel[Mist Village]@minecraft:the_end}
+[02:15:36] [Render thread/INFO]: Closed DhWorld of type [CLIENT_SERVER].
+[02:15:36] [Render thread/INFO]: Shutting down PriorityTaskPicker thread pool...
+[02:15:36] [C2ME Storage #3/INFO]: Storage thread Thread[#159,C2ME Storage #3,4,main] stopped
+[02:15:36] [C2ME Storage #2/INFO]: Storage thread Thread[#154,C2ME Storage #2,4,main] stopped
+[02:15:36] [C2ME Storage #1/INFO]: Storage thread Thread[#153,C2ME Storage #1,4,main] stopped
+[02:15:36] [C2ME Storage #5/INFO]: Storage thread Thread[#172,C2ME Storage #5,4,main] stopped
+[02:15:36] [C2ME Storage #8/INFO]: Storage thread Thread[#178,C2ME Storage #8,4,main] stopped
+[02:15:36] [C2ME Storage #7/INFO]: Storage thread Thread[#177,C2ME Storage #7,4,main] stopped
+[02:15:36] [C2ME Storage #9/INFO]: Storage thread Thread[#179,C2ME Storage #9,4,main] stopped
+[02:15:36] [C2ME Storage #6/INFO]: Storage thread Thread[#173,C2ME Storage #6,4,main] stopped
+[02:15:36] [C2ME Storage #4/INFO]: Storage thread Thread[#171,C2ME Storage #4,4,main] stopped
+[02:15:41] [Render thread/INFO]: Closing all [3] databases...
+[02:15:43] [Render thread/INFO]: Seed Renderer closed its checkpoint connection to Distant Horizons' database
+[02:15:43] [Render thread/INFO]: Seed Renderer released 3 world generator binding(s) as the world closed
+[02:15:43] [Render thread/INFO]: Finalizing world map session...
+[02:15:43] [Thread-14/INFO]: World map force-cleaned!
+[02:15:43] [Render thread/INFO]: World map session finalized.
+[02:15:43] [Render thread/INFO]: Stopping worker threads
+[02:15:43] [Render thread/INFO]: [ETF]: emissive suffixes loaded: [_e]
+[02:15:43] [Render thread/INFO]: [ETF]: emissive suffixes loaded: [_e]
+[02:15:48] [CullThread/INFO]: [STDOUT]: Shutting down culling task!
+[02:15:48] [Render thread/INFO]: Stopping!
+[02:15:48] [Render thread/INFO]: [ETF]: emissive suffixes loaded: [_e]
+[02:15:50] [Ixeris Event Polling Thread/INFO]: Exiting event polling thread.

@@ -1,0 +1,40 @@
+Retromod transform check
+
+Mod:     Shine
+Target:  MC 26.3
+Time:    2026-11-16 23:14:33
+Result:  needs review
+
+Found 25 issue(s):
+
+Missing Methods
+  - com.mojang.renderpearl.api.device.GpuDevice.precompilePipeline() not found in MC 26.3
+  - net.minecraft.client.resources.model.geometry.BakedQuad$MaterialInfo.shade() not found in MC 26.3
+  - net.minecraft.util.Util$OS.openPath() not found in MC 26.3
+  - net.minecraft.util.Util$OS.openUri() not found in MC 26.3
+  - com.mojang.renderpearl.api.commands.RenderPass.bindTexture() not found in MC 26.3
+  - com.mojang.renderpearl.api.pipeline.RenderPipeline.getVertexShader() not found in MC 26.3
+  - com.mojang.renderpearl.api.pipeline.BindGroupLayout$Builder.withSampler() not found in MC 26.3
+  - com.mojang.renderpearl.api.pipeline.CompiledRenderPipeline.isValid() not found in MC 26.3
+  - net.minecraft.client.renderer.chunk.ChunkSectionLayerGroup.outputTarget() not found in MC 26.3
+  - net.minecraft.client.renderer.CloudRenderer.render() not found in MC 26.3
+  - com.mojang.renderpearl.api.commands.RenderPassDescriptor.create() not found in MC 26.3
+  - com.mojang.renderpearl.api.commands.RenderPassDescriptor.withColorAttachment() not found in MC 26.3
+  - com.mojang.renderpearl.api.commands.RenderPassDescriptor.withDepthAttachment() not found in MC 26.3
+  - com.mojang.renderpearl.api.commands.RenderPassDescriptor.withRenderArea() not found in MC 26.3
+  - com.mojang.renderpearl.api.commands.RenderPassDescriptor.withColorAttachment() not found in MC 26.3
+  - com.mojang.renderpearl.api.commands.RenderPassDescriptor.withUnusedColorAttachment() not found in MC 26.3
+  - com.mojang.renderpearl.backend.opengl.GlRenderPipeline.info() not found in MC 26.3
+  - net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate$JigsawBlockInfo.info() not found in MC 26.3
+  - net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate$JigsawBlockInfo.of() not found in MC 26.3
+  - net.caffeinemc.mods.sodium.client.render.chunk.ChunkRenderer.render() not found in the installed mod or library that provides net.caffeinemc.mods.sodium.client.render.chunk.ChunkRenderer.
+
+Missing Fields
+  - net.minecraft.client.renderer.RenderPipelines.ARMOR_TRANSLUCENT not found in MC 26.3
+  - com.mojang.blaze3d.pipeline.RenderTarget.useDepth not found in MC 26.3
+  - com.mojang.blaze3d.systems.RenderSystem.outputColorTextureOverride not found in MC 26.3
+  - com.mojang.blaze3d.systems.RenderSystem.outputDepthTextureOverride not found in MC 26.3
+
+Missing Constructors
+  - com.mojang.blaze3d.resource.RenderTargetDescriptor.<init> with 5 params not found in MC 26.3
+

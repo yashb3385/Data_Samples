@@ -1,0 +1,3803 @@
+{
+  "schemaVersion": 2,
+  "timestamp": 1795444623315,
+  "modsCount": 92,
+  "status": "CLOSED_WITHOUT_CRASH_AFTER_JOIN",
+  "mods": [
+    {
+      "jarName": "fabric-loader-0.20.1.jar (modloader)",
+      "modId": "fabric",
+      "name": "fabric",
+      "version": "fabric-loader-0.20.1.jar",
+      "mixinConfigs": [],
+      "jarJarMods": []
+    },
+    {
+      "jarName": "aetherium-0.1.3-mc26.3-fabric.jar",
+      "modId": "aetherium",
+      "name": "Aetherium",
+      "version": "0.1.3+mc26.3-fabric",
+      "mixinConfigs": [
+        "aetherium.client.mixins.json",
+        "aetherium.lod.mixins.json",
+        "aetherium.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "antlr4-runtime-4.13.1.jar",
+          "modId": "org_antlr_antlr4-runtime",
+          "name": "antlr4-runtime",
+          "version": "4.13.1",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "glsl-transformer-3.0.0-pre3.jar",
+          "modId": "io_github_douira_glsl-transformer",
+          "name": "glsl-transformer",
+          "version": "3.0.0-pre3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "jcpp-1.4.14.jar",
+          "modId": "org_anarres_jcpp",
+          "name": "jcpp",
+          "version": "1.4.14",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 2058959529,
+      "modrinthHash": "cf86ebbeee71c4641eb5cbfeedf0f05c5c239fc0"
+    },
+    {
+      "jarName": "alternate-current-mc26.3-1.9.0.jar",
+      "modId": "alternate-current",
+      "name": "Alternate Current",
+      "version": "1.9.0",
+      "mixinConfigs": [
+        "alternate-current.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2034159989,
+      "modrinthHash": "1316efc4195fbf152f8521542bc2435bd588ddb6"
+    },
+    {
+      "jarName": "AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+      "modId": "ambientsounds",
+      "name": "AmbientSounds",
+      "version": "6.3.11",
+      "mixinConfigs": [
+        "ambientsounds.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3767066155,
+      "modrinthHash": "fff553cf5aef69026b1b25d1435da39e9097a2f3"
+    },
+    {
+      "jarName": "AsyncParticles-26.3.2.1%2B26.3.jar",
+      "modId": "asyncparticles",
+      "name": "AsyncParticles",
+      "version": "26.3.2.1",
+      "mixinConfigs": [
+        "asyncparticles-common.mixins.json",
+        "asyncparticles-neoforge.mixins.json",
+        "asyncparticles.target-modifier.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 832329658,
+      "modrinthHash": "1d3c4b461405355f3ec8f9e1d2d1db2a91f7b96e"
+    },
+    {
+      "jarName": "atmospherics-2.6.8-mc-26.3.jar",
+      "modId": "atmospherics",
+      "name": "Atmospherics",
+      "version": "2.6.9",
+      "mixinConfigs": [
+        "atmospherics.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "lwjgl-tinyfd-3.4.3-natives-linux.jar",
+          "modId": "org_lwjgl_lwjgl-tinyfd_natives-linux",
+          "name": "lwjgl-tinyfd",
+          "version": "3.4.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "lwjgl-tinyfd-3.4.3-natives-macos-arm64.jar",
+          "modId": "org_lwjgl_lwjgl-tinyfd_natives-macos-arm64",
+          "name": "lwjgl-tinyfd",
+          "version": "3.4.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "lwjgl-tinyfd-3.4.3-natives-macos.jar",
+          "modId": "org_lwjgl_lwjgl-tinyfd_natives-macos",
+          "name": "lwjgl-tinyfd",
+          "version": "3.4.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "lwjgl-tinyfd-3.4.3-natives-windows.jar",
+          "modId": "org_lwjgl_lwjgl-tinyfd_natives-windows",
+          "name": "lwjgl-tinyfd",
+          "version": "3.4.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "lwjgl-tinyfd-3.4.3.jar",
+          "modId": "org_lwjgl_lwjgl-tinyfd",
+          "name": "lwjgl-tinyfd",
+          "version": "3.4.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 1971981503,
+      "modrinthHash": "b7a749f6373b5f495a854837c54de81e238163d3"
+    },
+    {
+      "jarName": "BadOptimizations-2.4.1-26.3-fabric.jar",
+      "modId": "badoptimizations",
+      "name": "BadOptimizations",
+      "version": "2.4.1",
+      "mixinConfigs": [
+        "badoptimizations.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3004817855,
+      "modrinthHash": "4cc25ce6217326ff14169f5358921773297e9475"
+    },
+    {
+      "jarName": "baguettelib-26.3-Fabric-2.0.8.jar",
+      "modId": "baguettelib",
+      "name": "BaguetteLib",
+      "version": "2.0.8",
+      "mixinConfigs": [
+        "baguettelib.fabric.mixins.json",
+        "baguettelib.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2306973628,
+      "modrinthHash": "9a7395f94864ee022de8fa00c5506690652320fd"
+    },
+    {
+      "jarName": "bbe-fabric-1.4.0%2Bmc26.3-mod.jar",
+      "modId": "betterblockentities",
+      "name": "BBE",
+      "version": "1.4.0+mc26.3",
+      "mixinConfigs": [
+        "betterblockentities-common.mixins.json",
+        "betterblockentities-fabric.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3480574215,
+      "modrinthHash": "ef6cb9b2a7c2074e35a5994953f773e043070df3"
+    },
+    {
+      "jarName": "BetterCraftables_v8.0.0+mod_mc26.3.jar",
+      "modId": "better_craftables",
+      "name": "Better Craftables",
+      "version": "8.0.0",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 3622395859,
+      "modrinthHash": "cd08001c15309e035d162fa7575f7822cf7100d7"
+    },
+    {
+      "jarName": "BetterF3-20.0.0-Fabric-26.3.jar",
+      "modId": "betterf3",
+      "name": "BetterF3",
+      "version": "20.0.0",
+      "mixinConfigs": [
+        "betterf3.fabric.mixins.json",
+        "betterf3.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2700645937,
+      "modrinthHash": "418b70684cf0e5a48c861216c86ae97949bc39f7"
+    },
+    {
+      "jarName": "BetterGrassify-1.8.8%2Bfabric.26.3.jar",
+      "modId": "bettergrass",
+      "name": "BetterGrassify",
+      "version": "1.8.8+fabric.26.3",
+      "mixinConfigs": [
+        "bettergrass.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 35485152,
+      "modrinthHash": "626f74d3265d140f80ebb5ca1703f43ba07ff1bd"
+    },
+    {
+      "jarName": "BetterRenderDistance-1.2.2%2Bmc26.3.jar",
+      "modId": "betterrenderdistance",
+      "name": "BetterRenderDistance",
+      "version": "1.2.2",
+      "mixinConfigs": [
+        "betterrenderdistance.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3184850995,
+      "modrinthHash": "d02535e3ad5d1df5a6019dbc4aaf97ada723ef76"
+    },
+    {
+      "jarName": "BetterResolution-1.1.0%2Bmc26.3.jar",
+      "modId": "betterresolution",
+      "name": "BetterResolution",
+      "version": "1.1.0",
+      "mixinConfigs": [
+        "betterresolution.mixins.json",
+        "betterresolution.iris.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1775371071,
+      "modrinthHash": "bbcdf40dc94a0c184d71d305e50973d1c55e25ed"
+    },
+    {
+      "jarName": "BridgingMod-2.7.0%2B26.3.fabric-release.jar",
+      "modId": "bridgingmod",
+      "name": "Bridging Mod",
+      "version": "2.7.0+26.3",
+      "mixinConfigs": [
+        "bridgingmod.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 427688888,
+      "modrinthHash": "2a0833c87725752eb4e8a3cb3df126eeb50877c4"
+    },
+    {
+      "jarName": "c2me-fabric-mc26.3-0.4.2-alpha.0.116.jar",
+      "modId": "c2me",
+      "name": "Concurrent Chunk Management Engine",
+      "version": "0.4.2-alpha.0.116+26.3",
+      "mixinConfigs": [],
+      "jarJarMods": [
+        {
+          "jarName": "asyncutil-0.1.0.jar",
+          "modId": "com_ibm_async_asyncutil",
+          "name": "asyncutil",
+          "version": "0.1.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-base-mc26.3-0.4.2-alpha.0.116-all.jar",
+          "modId": "c2me-base",
+          "name": "Concurrent Chunk Management Engine (Base)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-base.mixins.json",
+            "c2me.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-client-uncapvd-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-client-uncapvd",
+          "name": "Concurrent Chunk Management Engine (Client/Uncap View Distance)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-client-uncapvd.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-fixes-chunkio-threading-issues-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-fixes-chunkio-threading-issues",
+          "name": "Concurrent Chunk Management Engine (Fixes/Chunk IO/Threading Issues)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-fixes-chunkio-threading-issues.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-fixes-general-threading-issues-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-fixes-general-threading-issues",
+          "name": "Concurrent Chunk Management Engine (Fixes/General/Threading Issues)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-fixes-general-threading-issues.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-fixes-worldgen-threading-issues-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-fixes-worldgen-threading-issues",
+          "name": "Concurrent Chunk Management Engine (Fixes/WorldGen/Threading Issues)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-fixes-worldgen-threading-issues.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-fixes-worldgen-vanilla-bugs-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-fixes-worldgen-vanilla-bugs",
+          "name": "Concurrent Chunk Management Engine (Fixes/WorldGen/Vanilla Bugs)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-fixes-worldgen-vanilla-bugs.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-notickvd-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-notickvd",
+          "name": "Concurrent Chunk Management Engine (No Tick View Distance)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-notickvd.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-opts-allocs-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-opts-allocs",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Memory Allocations)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-opts-allocs.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-opts-chunkio-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-opts-chunkio",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Chunk IO)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-opts-chunkio.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-opts-math-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-opts-math",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Math)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-opts-math.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-opts-natives-math-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-opts-natives-math",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Natives Math)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-opts-natives-math.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-opts-scheduling-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-opts-scheduling",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Scheduling)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-opts-scheduling.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-opts-worldgen-general-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-opts-worldgen-general",
+          "name": "Concurrent Chunk Management Engine (Optimizations/General WorldGen)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-opts-worldgen-general.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-opts-worldgen-vanilla-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-opts-worldgen-vanilla",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Vanilla WorldGen)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-opts-worldgen-vanilla.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-rewrites-chunk-serializer-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-rewrites-chunk-serializer",
+          "name": "Concurrent Chunk Management Engine (Rewrites/Chunk Serializer)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-rewrites-chunk-serializer.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-rewrites-chunk-system-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-rewrites-chunk-system",
+          "name": "Concurrent Chunk Management Engine (Rewrites/Chunk System)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-rewrites-chunk-system.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-rewrites-chunkio-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-rewrites-chunkio",
+          "name": "Concurrent Chunk Management Engine (Rewrites/Chunk IO)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-rewrites-chunkio.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-server-utils-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-server-utils",
+          "name": "Concurrent Chunk Management Engine (Server Utils)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-server-utils.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-fabric-threading-lighting-mc26.3-0.4.2-alpha.0.116.jar",
+          "modId": "c2me-threading-lighting",
+          "name": "Concurrent Chunk Management Engine (Threading/Lighting)",
+          "version": "0.4.2-alpha.0.116+26.3",
+          "mixinConfigs": [
+            "c2me-threading-lighting.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "caffeine-3.2.1.jar",
+          "modId": "com_github_ben-manes_caffeine_caffeine",
+          "name": "caffeine",
+          "version": "3.2.1",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "core-3.6.5.jar",
+          "modId": "com_electronwill_night-config_core",
+          "name": "core",
+          "version": "3.6.5",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "exp4j-0.4.8.jar",
+          "modId": "net_objecthunter_exp4j",
+          "name": "exp4j",
+          "version": "0.4.8",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "jctools-core-4.0.5.jar",
+          "modId": "org_jctools_jctools-core",
+          "name": "jctools-core",
+          "version": "4.0.5",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "reactive-streams-1.0.4.jar",
+          "modId": "org_reactivestreams_reactive-streams",
+          "name": "reactive-streams",
+          "version": "1.0.4",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "rxjava-3.1.12.jar",
+          "modId": "io_reactivex_rxjava3_rxjava",
+          "name": "rxjava",
+          "version": "3.1.12",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "toml-3.6.5.jar",
+          "modId": "com_electronwill_night-config_toml",
+          "name": "toml",
+          "version": "3.6.5",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3356942964,
+      "modrinthHash": "a1a40e938200dea3872a18bf5f46bad9bfab5c65"
+    },
+    {
+      "jarName": "cicada-lib-0.15.3%2B26.3.jar",
+      "modId": "cicada",
+      "name": "CICADA",
+      "version": "0.15.2+26.3",
+      "mixinConfigs": [
+        "cicada.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "snakeyaml-2.2.jar",
+          "modId": "org_yaml_snakeyaml",
+          "name": "snakeyaml",
+          "version": "2.2",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 1989644599,
+      "modrinthHash": "f982427b0a5615ba1b9396525970df3ce8511c7a"
+    },
+    {
+      "jarName": "Cinematic Interaction-Fabric-26.3-0.18.30.jar",
+      "modId": "cinematic",
+      "name": "Cinematic Interactions",
+      "version": "0.18.30",
+      "mixinConfigs": [
+        "cinematic.fabric.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 962515674,
+      "modrinthHash": "25d1de53f86cec5b3a98020f3f2f8d52b190647b"
+    },
+    {
+      "jarName": "cloth-config-fabric-26.3.159.jar",
+      "modId": "cloth-config",
+      "name": "Cloth Config v26.3",
+      "version": "26.3.159",
+      "mixinConfigs": [],
+      "jarJarMods": [
+        {
+          "jarName": "basic-math-0.6.1.jar",
+          "modId": "cloth-basic-math",
+          "version": "0.6.1",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 2088979477,
+      "modrinthHash": "9a5cce069380a2047250831dcb19f4ef1b15872d"
+    },
+    {
+      "jarName": "colorlight-26.3-0.2.7-beta.3.jar",
+      "modId": "colorlight",
+      "name": "ColorLight",
+      "version": "0.2.7-beta.3",
+      "mixinConfigs": [
+        "colorlighting.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1352355977,
+      "modrinthHash": "5bed106e09ff8406ba0412e19e993e2f621f6620"
+    },
+    {
+      "jarName": "continuity-3.0.1%2B26.3.jar",
+      "modId": "continuity",
+      "name": "Continuity",
+      "version": "3.0.1+26.3",
+      "mixinConfigs": [
+        "continuity.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1805167161,
+      "modrinthHash": "63d51781b2c87e3b4b4ca98a133db8c98d3f2afb"
+    },
+    {
+      "jarName": "coolrain-1.4.0-26.3.jar",
+      "modId": "coolrain",
+      "name": "CoolRain",
+      "version": "unspecified",
+      "mixinConfigs": [
+        "coolrain.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "midnightlib-1.9.3+26.3-fabric.jar",
+          "modId": "midnightlib",
+          "name": "MidnightLib",
+          "version": "1.9.3",
+          "mixinConfigs": [
+            "midnightlib.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 1936792677,
+      "modrinthHash": "07f9724c04e0e8050cff2d07e4503462b983184a"
+    },
+    {
+      "jarName": "CrashAssistant-fabric-26.2-26.3-1.11.14.jar",
+      "modId": "crash_assistant",
+      "name": "Crash Assistant",
+      "version": "1.11.14",
+      "mixinConfigs": [
+        "crash_assistant-fabric.mixins.json",
+        "crash_assistant.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "app.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 1757418,
+      "modrinthHash": "dea53a10e5fbfaacd18e212a0eb0fe328b3e9467"
+    },
+    {
+      "jarName": "CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+      "modId": "creativecore",
+      "name": "CreativeCore",
+      "version": "2.14.25",
+      "mixinConfigs": [
+        "creativecore.fabric.mixins.json",
+        "creativecore.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "bus-7.2.0.jar",
+          "modId": "net_neoforged_bus",
+          "name": "bus",
+          "version": "7.2.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 606546096,
+      "modrinthHash": "4d28a1ccab6a6d6709472ee3fb23c6e06f291830"
+    },
+    {
+      "jarName": "cupboard-fabric-26.3-4.2.jar",
+      "modId": "cupboard",
+      "name": "cupboard",
+      "version": "26.3-4.2",
+      "mixinConfigs": [
+        "cupboard.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1006549335,
+      "modrinthHash": "a3d53b259c44513fd27d1a1ccc998824c574c0c2"
+    },
+    {
+      "jarName": "CustomSkinLoader_Universal-15.1.jar",
+      "modId": "customskinloader-bootstrap",
+      "name": "CustomSkinLoader Bootstrap",
+      "version": "15.1",
+      "mixinConfigs": [
+        "customskinloader.bootstrap.fabric.v1.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "CustomSkinLoader-Common.jar",
+          "modId": "customskinloader",
+          "name": "CustomSkinLoader",
+          "version": "15.1",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jar-jar/"
+        }
+      ],
+      "curseForgeHash": 802685030,
+      "modrinthHash": "324e6921ecd576e44875981466e7f22170b6541a"
+    },
+    {
+      "jarName": "debugify-26.3.0.0.jar",
+      "modId": "debugify",
+      "name": "Debugify",
+      "version": "26.3.0.0",
+      "mixinConfigs": [
+        "debugify.mixins.json",
+        "debugify.client.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2678741867,
+      "modrinthHash": "62876ccaaaaad48c04499e4cf211433dc6c6e53b"
+    },
+    {
+      "jarName": "Distant Horizons SeedGen 0.9.1 for 26.3 Fabric.jar",
+      "modId": "seedrenderer",
+      "name": "Distant Horizons SeedGen",
+      "version": "0.9.1",
+      "mixinConfigs": [
+        "seedrenderer.dh.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3354738740,
+      "modrinthHash": "72a957f363a1448ba6346aaee2df953dccd3eb29"
+    },
+    {
+      "jarName": "DistantHorizons-3.3.4-26.3-fabric-neoforge.jar",
+      "modId": "distanthorizons",
+      "name": "Distant Horizons",
+      "version": "3.3.4",
+      "mixinConfigs": [
+        "DistantHorizons.fabric.mixins-refmap.json",
+        "DistantHorizons.neoforge.mixins.json",
+        "DistantHorizons.fabric.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "fabric-api-0.160.5+26.3.jar",
+          "modId": "fabric-api",
+          "name": "Fabric API",
+          "version": "0.160.5+26.3",
+          "mixinConfigs": [],
+          "jarJarMods": [
+            {
+              "jarName": "fabric-api-base-2.0.6+fcdff87f02.jar",
+              "modId": "fabric-api-base",
+              "name": "Fabric API Base",
+              "version": "2.0.6+fcdff87f02",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-api-lookup-api-v1-2.0.24+3434d6d902.jar",
+              "modId": "fabric-api-lookup-api-v1",
+              "name": "Fabric API Lookup API (v1)",
+              "version": "2.0.24+3434d6d902",
+              "mixinConfigs": [
+                "fabric-api-lookup-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-biome-api-v1-20.0.9+74ed1ea502.jar",
+              "modId": "fabric-biome-api-v1",
+              "name": "Fabric Biome API (v1)",
+              "version": "20.0.9+74ed1ea502",
+              "mixinConfigs": [
+                "fabric-biome-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-block-api-v1-3.1.0+0ae6f91102.jar",
+              "modId": "fabric-block-api-v1",
+              "name": "Fabric Block API (v1)",
+              "version": "3.1.0+0ae6f91102",
+              "mixinConfigs": [
+                "fabric-block-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-block-getter-api-v2-2.0.9+3434d6d902.jar",
+              "modId": "fabric-block-getter-api-v2",
+              "name": "Fabric BlockGetter API (v2)",
+              "version": "2.0.9+3434d6d902",
+              "mixinConfigs": [
+                "fabric-block-getter-api-v2.client.mixins.json",
+                "fabric-block-getter-api-v2.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-command-api-v2-3.1.2+fcdff87f02.jar",
+              "modId": "fabric-command-api-v2",
+              "name": "Fabric Command API (v2)",
+              "version": "3.1.2+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-command-api-v2.mixins.json",
+                "fabric-command-api-v2.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-content-registries-v0-15.0.3+74ed1ea502.jar",
+              "modId": "fabric-content-registries-v0",
+              "name": "Fabric Content Registries (v0)",
+              "version": "15.0.3+74ed1ea502",
+              "mixinConfigs": [
+                "fabric-content-registries-v0.mixins.json",
+                "fabric-content-registries-v0.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-convention-tags-v2-4.10.2+5a4e5fc602.jar",
+              "modId": "fabric-convention-tags-v2",
+              "name": "Fabric Convention Tags (v2)",
+              "version": "4.10.2+5a4e5fc602",
+              "mixinConfigs": [
+                "fabric-convention-tags-api-v2.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-crash-report-info-v1-1.0.7+fcdff87f02.jar",
+              "modId": "fabric-crash-report-info-v1",
+              "name": "Fabric Crash Report Info (v1)",
+              "version": "1.0.7+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-crash-report-info-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-creative-tab-api-v1-5.0.21+fcdff87f02.jar",
+              "modId": "fabric-creative-tab-api-v1",
+              "name": "Fabric Creative Tab API (v1)",
+              "version": "5.0.21+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-creative-tab-api-v1.mixins.json",
+                "fabric-creative-tab-api-v1.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-data-attachment-api-v1-2.2.30+3434d6d902.jar",
+              "modId": "fabric-data-attachment-api-v1",
+              "name": "Fabric Data Attachment API (v1)",
+              "version": "2.2.30+3434d6d902",
+              "mixinConfigs": [
+                "fabric-data-attachment-api-v1.mixins.json",
+                "fabric-data-attachment-api-v1.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-data-generation-api-v1-27.2.1+6317c5a702.jar",
+              "modId": "fabric-data-generation-api-v1",
+              "name": "Fabric Data Generation API (v1)",
+              "version": "27.2.1+6317c5a702",
+              "mixinConfigs": [
+                "fabric-data-generation-api-v1.mixins.json",
+                "fabric-data-generation-api-v1.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-debug-api-v1-1.0.4+3434d6d902.jar",
+              "modId": "fabric-debug-api-v1",
+              "name": "Fabric Debug API (v1)",
+              "version": "1.0.4+3434d6d902",
+              "mixinConfigs": [
+                "fabric-debug-api-v1.mixins.json",
+                "fabric-debug-api-v1.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-dimensions-v1-5.1.19+47f74c9802.jar",
+              "modId": "fabric-dimensions-v1",
+              "name": "Fabric Dimensions API (v1)",
+              "version": "5.1.19+47f74c9802",
+              "mixinConfigs": [
+                "fabric-dimensions-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-entity-events-v1-6.0.4+3434d6d902.jar",
+              "modId": "fabric-entity-events-v1",
+              "name": "Fabric Entity Events (v1)",
+              "version": "6.0.4+3434d6d902",
+              "mixinConfigs": [
+                "fabric-entity-events-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-events-interaction-v0-5.3.6+3434d6d902.jar",
+              "modId": "fabric-events-interaction-v0",
+              "name": "Fabric Events Interaction (v0)",
+              "version": "5.3.6+3434d6d902",
+              "mixinConfigs": [
+                "fabric-events-interaction-v0.mixins.json",
+                "fabric-events-interaction-v0.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-game-rule-api-v1-4.0.10+3434d6d902.jar",
+              "modId": "fabric-game-rule-api-v1",
+              "name": "Fabric Game Rule API (v1)",
+              "version": "4.0.10+3434d6d902",
+              "mixinConfigs": [
+                "fabric-game-rule-api-v1.mixins.json",
+                "fabric-game-rule-api-v1.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-item-api-v1-14.6.2+fcdff87f02.jar",
+              "modId": "fabric-item-api-v1",
+              "name": "Fabric Item API (v1)",
+              "version": "14.6.2+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-item-api-v1.client.mixins.json",
+                "fabric-item-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-key-mapping-api-v1-2.0.8+3434d6d902.jar",
+              "modId": "fabric-key-mapping-api-v1",
+              "name": "Fabric Key Mapping API (v1)",
+              "version": "2.0.8+3434d6d902",
+              "mixinConfigs": [
+                "fabric-key-mapping-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-lifecycle-events-v1-4.1.9+ffef5f6702.jar",
+              "modId": "fabric-lifecycle-events-v1",
+              "name": "Fabric Lifecycle Events (v1)",
+              "version": "4.1.9+ffef5f6702",
+              "mixinConfigs": [
+                "fabric-lifecycle-events-v1.client.mixins.json",
+                "fabric-lifecycle-events-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-loot-api-v3-4.0.7+b108b08b02.jar",
+              "modId": "fabric-loot-api-v3",
+              "name": "Fabric Loot API (v3)",
+              "version": "4.0.7+b108b08b02",
+              "mixinConfigs": [
+                "fabric-loot-api-v3.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-menu-api-v1-2.0.26+3434d6d902.jar",
+              "modId": "fabric-menu-api-v1",
+              "name": "Fabric Menu API (v1)",
+              "version": "2.0.26+3434d6d902",
+              "mixinConfigs": [
+                "fabric-menu-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-message-api-v1-7.0.10+3434d6d902.jar",
+              "modId": "fabric-message-api-v1",
+              "name": "Fabric Message API (v1)",
+              "version": "7.0.10+3434d6d902",
+              "mixinConfigs": [
+                "fabric-message-api-v1.client.mixins.json",
+                "fabric-message-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-model-loading-api-v1-8.0.34+fcdff87f02.jar",
+              "modId": "fabric-model-loading-api-v1",
+              "name": "Fabric Model Loading API (v1)",
+              "version": "8.0.34+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-model-loading-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-networking-api-v1-6.3.8+fcdff87f02.jar",
+              "modId": "fabric-networking-api-v1",
+              "name": "Fabric Networking API (v1)",
+              "version": "6.3.8+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-networking-api-v1.mixins.json",
+                "fabric-networking-api-v1.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-object-builder-api-v1-24.1.9+3434d6d902.jar",
+              "modId": "fabric-object-builder-api-v1",
+              "name": "Fabric Object Builder API (v1)",
+              "version": "24.1.9+3434d6d902",
+              "mixinConfigs": [
+                "fabric-object-builder-v1.mixins.json",
+                "fabric-object-builder-v1.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-particles-v1-5.0.24+3434d6d902.jar",
+              "modId": "fabric-particles-v1",
+              "name": "Fabric Particles (v1)",
+              "version": "5.0.24+3434d6d902",
+              "mixinConfigs": [
+                "fabric-particles-v1.client.mixins.json",
+                "fabric-particles-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-permission-api-v1-1.0.8+fcdff87f02.jar",
+              "modId": "fabric-permission-api-v1",
+              "name": "Fabric Permission API (v1)",
+              "version": "1.0.8+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-permission-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-recipe-api-v1-10.0.8+fcdff87f02.jar",
+              "modId": "fabric-recipe-api-v1",
+              "name": "Fabric Recipe API (v1)",
+              "version": "10.0.8+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-recipe-api-v1.mixins.json",
+                "fabric-recipe-api-v1.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-registry-sync-v0-8.0.1+fcdff87f02.jar",
+              "modId": "fabric-registry-sync-v0",
+              "name": "Fabric Registry Sync (v0)",
+              "version": "8.0.1+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-registry-sync-v0.mixins.json",
+                "fabric-registry-sync-v0.client.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-renderer-api-v1-17.0.14+2ce735b802.jar",
+              "modId": "fabric-renderer-api-v1",
+              "name": "Fabric Renderer API (v1)",
+              "version": "17.0.14+2ce735b802",
+              "mixinConfigs": [
+                "fabric-renderer-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-renderer-indigo-9.1.22+b9d63e3302.jar",
+              "modId": "fabric-renderer-indigo",
+              "name": "Fabric Renderer - Indigo",
+              "version": "9.1.22+b9d63e3302",
+              "mixinConfigs": [
+                "fabric-renderer-indigo.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-rendering-fluids-v1-6.0.6+3434d6d902.jar",
+              "modId": "fabric-rendering-fluids-v1",
+              "name": "Fabric Rendering Fluids (v1)",
+              "version": "6.0.6+3434d6d902",
+              "mixinConfigs": [
+                "fabric-rendering-fluids-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-rendering-v1-27.0.14+901a437c02.jar",
+              "modId": "fabric-rendering-v1",
+              "name": "Fabric Rendering (v1)",
+              "version": "27.0.14+901a437c02",
+              "mixinConfigs": [
+                "fabric-rendering-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-resource-conditions-api-v1-6.1.5+3434d6d902.jar",
+              "modId": "fabric-resource-conditions-api-v1",
+              "name": "Fabric Resource Conditions API (v1)",
+              "version": "6.1.5+3434d6d902",
+              "mixinConfigs": [
+                "fabric-resource-conditions-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-resource-loader-v0-3.3.26+4fc5413f02.jar",
+              "modId": "fabric-resource-loader-v0",
+              "name": "Fabric Resource Loader (v0)",
+              "version": "3.3.26+4fc5413f02",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-resource-loader-v1-3.0.4+fcdff87f02.jar",
+              "modId": "fabric-resource-loader-v1",
+              "name": "Fabric Resource Loader (v1)",
+              "version": "3.0.4+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-resource-loader-v1.client.mixins.json",
+                "fabric-resource-loader-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-screen-api-v1-5.2.3+1087e13e02.jar",
+              "modId": "fabric-screen-api-v1",
+              "name": "Fabric Screen API (v1)",
+              "version": "5.2.3+1087e13e02",
+              "mixinConfigs": [
+                "fabric-screen-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-serialization-api-v1-2.0.7+74ed1ea502.jar",
+              "modId": "fabric-serialization-api-v1",
+              "name": "Fabric Serialization API (v1)",
+              "version": "2.0.7+74ed1ea502",
+              "mixinConfigs": [
+                "fabric-serialization-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-sound-api-v1-2.0.7+3434d6d902.jar",
+              "modId": "fabric-sound-api-v1",
+              "name": "Fabric Sound API (v1)",
+              "version": "2.0.7+3434d6d902",
+              "mixinConfigs": [
+                "fabric-sound-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-tag-api-v1-2.1.10+fcdff87f02.jar",
+              "modId": "fabric-tag-api-v1",
+              "name": "Fabric Tag API (v1)",
+              "version": "2.1.10+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-tag-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-transfer-api-v1-8.0.25+fcdff87f02.jar",
+              "modId": "fabric-transfer-api-v1",
+              "name": "Fabric Transfer API (v1)",
+              "version": "8.0.25+fcdff87f02",
+              "mixinConfigs": [
+                "fabric-transfer-api-v1.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "fabric-transitive-access-wideners-v1-8.1.16+52268a0e02.jar",
+              "modId": "fabric-transitive-access-wideners-v1",
+              "name": "Fabric Transitive Access Wideners (v1)",
+              "version": "8.1.16+52268a0e02",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            }
+          ],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-api-base-2.0.6+fcdff87f02.jar",
+          "modId": "fabric-api-base",
+          "name": "Fabric API Base",
+          "version": "2.0.6+fcdff87f02",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-api-lookup-api-v1-2.0.24+3434d6d902.jar",
+          "modId": "fabric-api-lookup-api-v1",
+          "name": "Fabric API Lookup API (v1)",
+          "version": "2.0.24+3434d6d902",
+          "mixinConfigs": [
+            "fabric-api-lookup-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-biome-api-v1-20.0.9+74ed1ea502.jar",
+          "modId": "fabric-biome-api-v1",
+          "name": "Fabric Biome API (v1)",
+          "version": "20.0.9+74ed1ea502",
+          "mixinConfigs": [
+            "fabric-biome-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-block-api-v1-3.1.0+0ae6f91102.jar",
+          "modId": "fabric-block-api-v1",
+          "name": "Fabric Block API (v1)",
+          "version": "3.1.0+0ae6f91102",
+          "mixinConfigs": [
+            "fabric-block-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-block-getter-api-v2-2.0.9+3434d6d902.jar",
+          "modId": "fabric-block-getter-api-v2",
+          "name": "Fabric BlockGetter API (v2)",
+          "version": "2.0.9+3434d6d902",
+          "mixinConfigs": [
+            "fabric-block-getter-api-v2.client.mixins.json",
+            "fabric-block-getter-api-v2.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-client-gametest-api-v1-6.0.7+4be74c3f02.jar",
+          "modId": "fabric-client-gametest-api-v1",
+          "name": "Fabric Client Game Test API (v1)",
+          "version": "6.0.7+4be74c3f02",
+          "mixinConfigs": [
+            "fabric-client-gametest-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-command-api-v2-3.1.2+fcdff87f02.jar",
+          "modId": "fabric-command-api-v2",
+          "name": "Fabric Command API (v2)",
+          "version": "3.1.2+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-command-api-v2.mixins.json",
+            "fabric-command-api-v2.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-content-registries-v0-15.0.3+74ed1ea502.jar",
+          "modId": "fabric-content-registries-v0",
+          "name": "Fabric Content Registries (v0)",
+          "version": "15.0.3+74ed1ea502",
+          "mixinConfigs": [
+            "fabric-content-registries-v0.mixins.json",
+            "fabric-content-registries-v0.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-convention-tags-v2-4.10.2+5a4e5fc602.jar",
+          "modId": "fabric-convention-tags-v2",
+          "name": "Fabric Convention Tags (v2)",
+          "version": "4.10.2+5a4e5fc602",
+          "mixinConfigs": [
+            "fabric-convention-tags-api-v2.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-crash-report-info-v1-1.0.7+fcdff87f02.jar",
+          "modId": "fabric-crash-report-info-v1",
+          "name": "Fabric Crash Report Info (v1)",
+          "version": "1.0.7+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-crash-report-info-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-creative-tab-api-v1-5.0.21+fcdff87f02.jar",
+          "modId": "fabric-creative-tab-api-v1",
+          "name": "Fabric Creative Tab API (v1)",
+          "version": "5.0.21+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-creative-tab-api-v1.mixins.json",
+            "fabric-creative-tab-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-data-attachment-api-v1-2.2.30+3434d6d902.jar",
+          "modId": "fabric-data-attachment-api-v1",
+          "name": "Fabric Data Attachment API (v1)",
+          "version": "2.2.30+3434d6d902",
+          "mixinConfigs": [
+            "fabric-data-attachment-api-v1.mixins.json",
+            "fabric-data-attachment-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-data-generation-api-v1-27.2.1+6317c5a702.jar",
+          "modId": "fabric-data-generation-api-v1",
+          "name": "Fabric Data Generation API (v1)",
+          "version": "27.2.1+6317c5a702",
+          "mixinConfigs": [
+            "fabric-data-generation-api-v1.mixins.json",
+            "fabric-data-generation-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-debug-api-v1-1.0.4+3434d6d902.jar",
+          "modId": "fabric-debug-api-v1",
+          "name": "Fabric Debug API (v1)",
+          "version": "1.0.4+3434d6d902",
+          "mixinConfigs": [
+            "fabric-debug-api-v1.mixins.json",
+            "fabric-debug-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-dimensions-v1-5.1.19+47f74c9802.jar",
+          "modId": "fabric-dimensions-v1",
+          "name": "Fabric Dimensions API (v1)",
+          "version": "5.1.19+47f74c9802",
+          "mixinConfigs": [
+            "fabric-dimensions-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-entity-events-v1-6.0.4+3434d6d902.jar",
+          "modId": "fabric-entity-events-v1",
+          "name": "Fabric Entity Events (v1)",
+          "version": "6.0.4+3434d6d902",
+          "mixinConfigs": [
+            "fabric-entity-events-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-events-interaction-v0-5.3.6+3434d6d902.jar",
+          "modId": "fabric-events-interaction-v0",
+          "name": "Fabric Events Interaction (v0)",
+          "version": "5.3.6+3434d6d902",
+          "mixinConfigs": [
+            "fabric-events-interaction-v0.mixins.json",
+            "fabric-events-interaction-v0.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-game-rule-api-v1-4.0.10+3434d6d902.jar",
+          "modId": "fabric-game-rule-api-v1",
+          "name": "Fabric Game Rule API (v1)",
+          "version": "4.0.10+3434d6d902",
+          "mixinConfigs": [
+            "fabric-game-rule-api-v1.mixins.json",
+            "fabric-game-rule-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-item-api-v1-14.6.2+fcdff87f02.jar",
+          "modId": "fabric-item-api-v1",
+          "name": "Fabric Item API (v1)",
+          "version": "14.6.2+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-item-api-v1.client.mixins.json",
+            "fabric-item-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-key-mapping-api-v1-2.0.8+3434d6d902.jar",
+          "modId": "fabric-key-mapping-api-v1",
+          "name": "Fabric Key Mapping API (v1)",
+          "version": "2.0.8+3434d6d902",
+          "mixinConfigs": [
+            "fabric-key-mapping-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-lifecycle-events-v1-4.1.9+ffef5f6702.jar",
+          "modId": "fabric-lifecycle-events-v1",
+          "name": "Fabric Lifecycle Events (v1)",
+          "version": "4.1.9+ffef5f6702",
+          "mixinConfigs": [
+            "fabric-lifecycle-events-v1.client.mixins.json",
+            "fabric-lifecycle-events-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-loot-api-v3-4.0.7+b108b08b02.jar",
+          "modId": "fabric-loot-api-v3",
+          "name": "Fabric Loot API (v3)",
+          "version": "4.0.7+b108b08b02",
+          "mixinConfigs": [
+            "fabric-loot-api-v3.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-menu-api-v1-2.0.26+3434d6d902.jar",
+          "modId": "fabric-menu-api-v1",
+          "name": "Fabric Menu API (v1)",
+          "version": "2.0.26+3434d6d902",
+          "mixinConfigs": [
+            "fabric-menu-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-message-api-v1-7.0.10+3434d6d902.jar",
+          "modId": "fabric-message-api-v1",
+          "name": "Fabric Message API (v1)",
+          "version": "7.0.10+3434d6d902",
+          "mixinConfigs": [
+            "fabric-message-api-v1.client.mixins.json",
+            "fabric-message-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-model-loading-api-v1-8.0.34+fcdff87f02.jar",
+          "modId": "fabric-model-loading-api-v1",
+          "name": "Fabric Model Loading API (v1)",
+          "version": "8.0.34+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-model-loading-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-networking-api-v1-6.3.8+fcdff87f02.jar",
+          "modId": "fabric-networking-api-v1",
+          "name": "Fabric Networking API (v1)",
+          "version": "6.3.8+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-networking-api-v1.mixins.json",
+            "fabric-networking-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-object-builder-api-v1-24.1.9+3434d6d902.jar",
+          "modId": "fabric-object-builder-api-v1",
+          "name": "Fabric Object Builder API (v1)",
+          "version": "24.1.9+3434d6d902",
+          "mixinConfigs": [
+            "fabric-object-builder-v1.mixins.json",
+            "fabric-object-builder-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-particles-v1-5.0.24+3434d6d902.jar",
+          "modId": "fabric-particles-v1",
+          "name": "Fabric Particles (v1)",
+          "version": "5.0.24+3434d6d902",
+          "mixinConfigs": [
+            "fabric-particles-v1.client.mixins.json",
+            "fabric-particles-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-permission-api-v1-1.0.8+fcdff87f02.jar",
+          "modId": "fabric-permission-api-v1",
+          "name": "Fabric Permission API (v1)",
+          "version": "1.0.8+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-permission-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-recipe-api-v1-10.0.8+fcdff87f02.jar",
+          "modId": "fabric-recipe-api-v1",
+          "name": "Fabric Recipe API (v1)",
+          "version": "10.0.8+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-recipe-api-v1.mixins.json",
+            "fabric-recipe-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-registry-sync-v0-8.0.1+fcdff87f02.jar",
+          "modId": "fabric-registry-sync-v0",
+          "name": "Fabric Registry Sync (v0)",
+          "version": "8.0.1+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-registry-sync-v0.mixins.json",
+            "fabric-registry-sync-v0.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-renderer-api-v1-17.0.14+2ce735b802.jar",
+          "modId": "fabric-renderer-api-v1",
+          "name": "Fabric Renderer API (v1)",
+          "version": "17.0.14+2ce735b802",
+          "mixinConfigs": [
+            "fabric-renderer-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-renderer-indigo-9.1.22+b9d63e3302.jar",
+          "modId": "fabric-renderer-indigo",
+          "name": "Fabric Renderer - Indigo",
+          "version": "9.1.22+b9d63e3302",
+          "mixinConfigs": [
+            "fabric-renderer-indigo.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-rendering-fluids-v1-6.0.6+3434d6d902.jar",
+          "modId": "fabric-rendering-fluids-v1",
+          "name": "Fabric Rendering Fluids (v1)",
+          "version": "6.0.6+3434d6d902",
+          "mixinConfigs": [
+            "fabric-rendering-fluids-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-rendering-v1-27.0.14+901a437c02.jar",
+          "modId": "fabric-rendering-v1",
+          "name": "Fabric Rendering (v1)",
+          "version": "27.0.14+901a437c02",
+          "mixinConfigs": [
+            "fabric-rendering-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-resource-conditions-api-v1-6.1.5+3434d6d902.jar",
+          "modId": "fabric-resource-conditions-api-v1",
+          "name": "Fabric Resource Conditions API (v1)",
+          "version": "6.1.5+3434d6d902",
+          "mixinConfigs": [
+            "fabric-resource-conditions-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-resource-loader-v0-3.3.26+4fc5413f02.jar",
+          "modId": "fabric-resource-loader-v0",
+          "name": "Fabric Resource Loader (v0)",
+          "version": "3.3.26+4fc5413f02",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-resource-loader-v1-3.0.4+fcdff87f02.jar",
+          "modId": "fabric-resource-loader-v1",
+          "name": "Fabric Resource Loader (v1)",
+          "version": "3.0.4+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-resource-loader-v1.client.mixins.json",
+            "fabric-resource-loader-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-screen-api-v1-5.2.3+1087e13e02.jar",
+          "modId": "fabric-screen-api-v1",
+          "name": "Fabric Screen API (v1)",
+          "version": "5.2.3+1087e13e02",
+          "mixinConfigs": [
+            "fabric-screen-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-serialization-api-v1-2.0.7+74ed1ea502.jar",
+          "modId": "fabric-serialization-api-v1",
+          "name": "Fabric Serialization API (v1)",
+          "version": "2.0.7+74ed1ea502",
+          "mixinConfigs": [
+            "fabric-serialization-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-sound-api-v1-2.0.7+3434d6d902.jar",
+          "modId": "fabric-sound-api-v1",
+          "name": "Fabric Sound API (v1)",
+          "version": "2.0.7+3434d6d902",
+          "mixinConfigs": [
+            "fabric-sound-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-tag-api-v1-2.1.10+fcdff87f02.jar",
+          "modId": "fabric-tag-api-v1",
+          "name": "Fabric Tag API (v1)",
+          "version": "2.1.10+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-tag-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-transfer-api-v1-8.0.25+fcdff87f02.jar",
+          "modId": "fabric-transfer-api-v1",
+          "name": "Fabric Transfer API (v1)",
+          "version": "8.0.25+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-transfer-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-transitive-access-wideners-v1-8.1.16+52268a0e02.jar",
+          "modId": "fabric-transitive-access-wideners-v1",
+          "name": "Fabric Transitive Access Wideners (v1)",
+          "version": "8.1.16+52268a0e02",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 2832010698,
+      "modrinthHash": "310c0363068dfae18e91f799ed671a591b6ad49a"
+    },
+    {
+      "jarName": "do_a_barrel_roll-fabric-3.8.5%2B26.3.jar",
+      "modId": "do_a_barrel_roll",
+      "name": "Do a Barrel Roll",
+      "version": "3.8.5",
+      "mixinConfigs": [
+        "do_a_barrel_roll.compat.modmenu.mixins.json",
+        "do_a_barrel_roll.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "fabric-permissions-api-0.7.0.jar",
+          "modId": "fabric-permissions-api-v0",
+          "name": "fabric-permissions-api",
+          "version": "0.7.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3503493978,
+      "modrinthHash": "cd06332bb6e82c24545163e7c1a6ffa44d7caf7a"
+    },
+    {
+      "jarName": "durabilitytooltip-1.2.0a-fabric-mc26.3.jar",
+      "modId": "durabilitytooltip",
+      "name": "Durability Tooltip",
+      "version": "1.2.0+a",
+      "mixinConfigs": [
+        "durabilitytooltip.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2971600680,
+      "modrinthHash": "c0c7de5d3ff29235eab689edc6704dfb804c8410"
+    },
+    {
+      "jarName": "dynamic-fps-3.11.10%2Bminecraft-26.3.0-fabric.jar",
+      "modId": "dynamic_fps",
+      "name": "Dynamic FPS",
+      "version": "3.11.10",
+      "mixinConfigs": [
+        "dynamic_fps.fabric.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "battery-2.1.0.jar",
+          "modId": "net_lostluma_battery",
+          "name": "battery",
+          "version": "2.1.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "dynamic-fps-3.11.10+minecraft-26.3.0-common.jar",
+          "modId": "dynamic_fps_common",
+          "name": "Dynamic FPS Common",
+          "version": "3.11.10",
+          "mixinConfigs": [
+            "dynamic_fps.common.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 910984354,
+      "modrinthHash": "a4860c9480f0ce1a468e1e4c254214b1f97e19b3"
+    },
+    {
+      "jarName": "e4mc-fabric-6.2.3-modern.jar",
+      "modId": "e4mc",
+      "name": "e4mc",
+      "version": "6.2.3+modern",
+      "mixinConfigs": [
+        "e4mc.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "kaleido-config-0.3.3+1.3.2.jar",
+          "modId": "folk_sisby_kaleido-config",
+          "name": "kaleido-config",
+          "version": "0.3.3+1.3.2",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3757148484,
+      "modrinthHash": "78a4feb50b8cb67a80ca172a56e85c9cd79d9fbb"
+    },
+    {
+      "jarName": "elytratrails-1.6.5-26.3.jar",
+      "modId": "elytratrails",
+      "name": "Elytra Contrails",
+      "version": "1.6.5-26.3",
+      "mixinConfigs": [
+        "elytratrails.client.mixins.json",
+        "elytratrails.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3100953773,
+      "modrinthHash": "8287b7adb160bd3deec0390735093744423f33aa"
+    },
+    {
+      "jarName": "entity_model_features-3.3.12-26.3-fabric.jar",
+      "modId": "entity_model_features",
+      "name": "Entity Model Features",
+      "version": "3.3.12",
+      "mixinConfigs": [
+        "entity_model_features.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1329235116,
+      "modrinthHash": "2d076285c7e0671165fc86a827e62ce88ddcd201"
+    },
+    {
+      "jarName": "entity_texture_features-7.2.7-26.3-fabric.jar",
+      "modId": "entity_texture_features",
+      "name": "Entity Texture Features",
+      "version": "7.2.7",
+      "mixinConfigs": [
+        "entity_texture_features.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3855484714,
+      "modrinthHash": "29f48f42d72007ce13b4678fac5b2ef5986879e4"
+    },
+    {
+      "jarName": "entityculling-fabric-1.11.3-mc26.3.jar",
+      "modId": "entityculling",
+      "name": "EntityCulling",
+      "version": "1.11.3",
+      "mixinConfigs": [
+        "entityculling.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "TRansition-1.0.26-26.3-fabric-SNAPSHOT.jar",
+          "modId": "transition",
+          "name": "TRansition",
+          "version": "1.0.26",
+          "mixinConfigs": [
+            "transition.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "TRender-1.0.17-26.3-fabric-SNAPSHOT.jar",
+          "modId": "trender",
+          "name": "TRender",
+          "version": "1.0.17",
+          "mixinConfigs": [
+            "trender.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3881443555,
+      "modrinthHash": "45f47f7a067f5efd733a32767dc3d1d770678b2a"
+    },
+    {
+      "jarName": "fabric-api-0.165.0+26.3.jar",
+      "modId": "fabric-api",
+      "name": "Fabric API",
+      "version": "0.165.0+26.3",
+      "mixinConfigs": [],
+      "jarJarMods": [
+        {
+          "jarName": "fabric-advancement-api-v1-1.0.1+38c7a2d55d.jar",
+          "modId": "fabric-advancement-api-v1",
+          "name": "Fabric Advancement API (v1)",
+          "version": "1.0.1+38c7a2d55d",
+          "mixinConfigs": [
+            "fabric-advancement-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-api-base-2.0.6+fcdff87f5d.jar",
+          "modId": "fabric-api-base",
+          "name": "Fabric API Base",
+          "version": "2.0.6+fcdff87f5d",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-api-lookup-api-v1-2.0.24+3434d6d95d.jar",
+          "modId": "fabric-api-lookup-api-v1",
+          "name": "Fabric API Lookup API (v1)",
+          "version": "2.0.24+3434d6d95d",
+          "mixinConfigs": [
+            "fabric-api-lookup-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-biome-api-v1-20.1.1+85210bca5d.jar",
+          "modId": "fabric-biome-api-v1",
+          "name": "Fabric Biome API (v1)",
+          "version": "20.1.1+85210bca5d",
+          "mixinConfigs": [
+            "fabric-biome-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-block-api-v1-3.1.0+0ae6f9115d.jar",
+          "modId": "fabric-block-api-v1",
+          "name": "Fabric Block API (v1)",
+          "version": "3.1.0+0ae6f9115d",
+          "mixinConfigs": [
+            "fabric-block-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-block-getter-api-v2-2.0.9+3434d6d95d.jar",
+          "modId": "fabric-block-getter-api-v2",
+          "name": "Fabric BlockGetter API (v2)",
+          "version": "2.0.9+3434d6d95d",
+          "mixinConfigs": [
+            "fabric-block-getter-api-v2.client.mixins.json",
+            "fabric-block-getter-api-v2.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-command-api-v2-3.1.2+fcdff87f5d.jar",
+          "modId": "fabric-command-api-v2",
+          "name": "Fabric Command API (v2)",
+          "version": "3.1.2+fcdff87f5d",
+          "mixinConfigs": [
+            "fabric-command-api-v2.mixins.json",
+            "fabric-command-api-v2.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-content-registries-v0-15.0.6+74ed1ea55d.jar",
+          "modId": "fabric-content-registries-v0",
+          "name": "Fabric Content Registries (v0)",
+          "version": "15.0.6+74ed1ea55d",
+          "mixinConfigs": [
+            "fabric-content-registries-v0.mixins.json",
+            "fabric-content-registries-v0.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-convention-tags-v2-4.10.5+187b64905d.jar",
+          "modId": "fabric-convention-tags-v2",
+          "name": "Fabric Convention Tags (v2)",
+          "version": "4.10.5+187b64905d",
+          "mixinConfigs": [
+            "fabric-convention-tags-api-v2.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-crash-report-info-v1-1.0.7+fcdff87f5d.jar",
+          "modId": "fabric-crash-report-info-v1",
+          "name": "Fabric Crash Report Info (v1)",
+          "version": "1.0.7+fcdff87f5d",
+          "mixinConfigs": [
+            "fabric-crash-report-info-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-creative-tab-api-v1-5.0.22+fcdff87f5d.jar",
+          "modId": "fabric-creative-tab-api-v1",
+          "name": "Fabric Creative Tab API (v1)",
+          "version": "5.0.22+fcdff87f5d",
+          "mixinConfigs": [
+            "fabric-creative-tab-api-v1.mixins.json",
+            "fabric-creative-tab-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-data-attachment-api-v1-2.2.33+b9b88df45d.jar",
+          "modId": "fabric-data-attachment-api-v1",
+          "name": "Fabric Data Attachment API (v1)",
+          "version": "2.2.33+b9b88df45d",
+          "mixinConfigs": [
+            "fabric-data-attachment-api-v1.mixins.json",
+            "fabric-data-attachment-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-data-generation-api-v1-27.4.2+187b64905d.jar",
+          "modId": "fabric-data-generation-api-v1",
+          "name": "Fabric Data Generation API (v1)",
+          "version": "27.4.2+187b64905d",
+          "mixinConfigs": [
+            "fabric-data-generation-api-v1.mixins.json",
+            "fabric-data-generation-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-debug-api-v1-1.0.5+5af7744b5d.jar",
+          "modId": "fabric-debug-api-v1",
+          "name": "Fabric Debug API (v1)",
+          "version": "1.0.5+5af7744b5d",
+          "mixinConfigs": [
+            "fabric-debug-api-v1.mixins.json",
+            "fabric-debug-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-dimensions-v1-5.1.20+5af7744b5d.jar",
+          "modId": "fabric-dimensions-v1",
+          "name": "Fabric Dimensions API (v1)",
+          "version": "5.1.20+5af7744b5d",
+          "mixinConfigs": [
+            "fabric-dimensions-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-entity-events-v1-6.0.4+3434d6d95d.jar",
+          "modId": "fabric-entity-events-v1",
+          "name": "Fabric Entity Events (v1)",
+          "version": "6.0.4+3434d6d95d",
+          "mixinConfigs": [
+            "fabric-entity-events-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-events-interaction-v0-5.3.9+b9b88df45d.jar",
+          "modId": "fabric-events-interaction-v0",
+          "name": "Fabric Events Interaction (v0)",
+          "version": "5.3.9+b9b88df45d",
+          "mixinConfigs": [
+            "fabric-events-interaction-v0.mixins.json",
+            "fabric-events-interaction-v0.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-game-rule-api-v1-4.0.10+3434d6d95d.jar",
+          "modId": "fabric-game-rule-api-v1",
+          "name": "Fabric Game Rule API (v1)",
+          "version": "4.0.10+3434d6d95d",
+          "mixinConfigs": [
+            "fabric-game-rule-api-v1.mixins.json",
+            "fabric-game-rule-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-item-api-v1-14.8.0+d1c0d72b5d.jar",
+          "modId": "fabric-item-api-v1",
+          "name": "Fabric Item API (v1)",
+          "version": "14.8.0+d1c0d72b5d",
+          "mixinConfigs": [
+            "fabric-item-api-v1.client.mixins.json",
+            "fabric-item-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-key-mapping-api-v1-2.0.8+3434d6d95d.jar",
+          "modId": "fabric-key-mapping-api-v1",
+          "name": "Fabric Key Mapping API (v1)",
+          "version": "2.0.8+3434d6d95d",
+          "mixinConfigs": [
+            "fabric-key-mapping-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-lifecycle-events-v1-4.1.9+ffef5f675d.jar",
+          "modId": "fabric-lifecycle-events-v1",
+          "name": "Fabric Lifecycle Events (v1)",
+          "version": "4.1.9+ffef5f675d",
+          "mixinConfigs": [
+            "fabric-lifecycle-events-v1.client.mixins.json",
+            "fabric-lifecycle-events-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-loot-api-v3-4.0.9+4068fd645d.jar",
+          "modId": "fabric-loot-api-v3",
+          "name": "Fabric Loot API (v3)",
+          "version": "4.0.9+4068fd645d",
+          "mixinConfigs": [
+            "fabric-loot-api-v3.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-menu-api-v1-2.0.30+ed66f0a35d.jar",
+          "modId": "fabric-menu-api-v1",
+          "name": "Fabric Menu API (v1)",
+          "version": "2.0.30+ed66f0a35d",
+          "mixinConfigs": [
+            "fabric-menu-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-message-api-v1-7.0.10+3434d6d95d.jar",
+          "modId": "fabric-message-api-v1",
+          "name": "Fabric Message API (v1)",
+          "version": "7.0.10+3434d6d95d",
+          "mixinConfigs": [
+            "fabric-message-api-v1.client.mixins.json",
+            "fabric-message-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-model-loading-api-v1-8.0.37+fcdff87f5d.jar",
+          "modId": "fabric-model-loading-api-v1",
+          "name": "Fabric Model Loading API (v1)",
+          "version": "8.0.37+fcdff87f5d",
+          "mixinConfigs": [
+            "fabric-model-loading-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-networking-api-v1-6.4.0+a21c9eb65d.jar",
+          "modId": "fabric-networking-api-v1",
+          "name": "Fabric Networking API (v1)",
+          "version": "6.4.0+a21c9eb65d",
+          "mixinConfigs": [
+            "fabric-networking-api-v1.mixins.json",
+            "fabric-networking-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-object-builder-api-v1-24.1.12+e2f63d3e5d.jar",
+          "modId": "fabric-object-builder-api-v1",
+          "name": "Fabric Object Builder API (v1)",
+          "version": "24.1.12+e2f63d3e5d",
+          "mixinConfigs": [
+            "fabric-object-builder-v1.mixins.json",
+            "fabric-object-builder-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-particles-v1-5.0.27+3434d6d95d.jar",
+          "modId": "fabric-particles-v1",
+          "name": "Fabric Particles (v1)",
+          "version": "5.0.27+3434d6d95d",
+          "mixinConfigs": [
+            "fabric-particles-v1.client.mixins.json",
+            "fabric-particles-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-permission-api-v1-1.0.8+fcdff87f5d.jar",
+          "modId": "fabric-permission-api-v1",
+          "name": "Fabric Permission API (v1)",
+          "version": "1.0.8+fcdff87f5d",
+          "mixinConfigs": [
+            "fabric-permission-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-recipe-api-v1-10.0.11+b9b88df45d.jar",
+          "modId": "fabric-recipe-api-v1",
+          "name": "Fabric Recipe API (v1)",
+          "version": "10.0.11+b9b88df45d",
+          "mixinConfigs": [
+            "fabric-recipe-api-v1.mixins.json",
+            "fabric-recipe-api-v1.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-registry-sync-v0-8.0.4+1ca9f6365d.jar",
+          "modId": "fabric-registry-sync-v0",
+          "name": "Fabric Registry Sync (v0)",
+          "version": "8.0.4+1ca9f6365d",
+          "mixinConfigs": [
+            "fabric-registry-sync-v0.mixins.json",
+            "fabric-registry-sync-v0.client.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-renderer-api-v1-17.0.17+79385d0b5d.jar",
+          "modId": "fabric-renderer-api-v1",
+          "name": "Fabric Renderer API (v1)",
+          "version": "17.0.17+79385d0b5d",
+          "mixinConfigs": [
+            "fabric-renderer-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-renderer-indigo-9.1.25+b9d63e335d.jar",
+          "modId": "fabric-renderer-indigo",
+          "name": "Fabric Renderer - Indigo",
+          "version": "9.1.25+b9d63e335d",
+          "mixinConfigs": [
+            "fabric-renderer-indigo.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-rendering-fluids-v1-6.0.6+3434d6d95d.jar",
+          "modId": "fabric-rendering-fluids-v1",
+          "name": "Fabric Rendering Fluids (v1)",
+          "version": "6.0.6+3434d6d95d",
+          "mixinConfigs": [
+            "fabric-rendering-fluids-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-rendering-v1-27.2.0+eb9fe70b5d.jar",
+          "modId": "fabric-rendering-v1",
+          "name": "Fabric Rendering (v1)",
+          "version": "27.2.0+eb9fe70b5d",
+          "mixinConfigs": [
+            "fabric-rendering-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-resource-conditions-api-v1-6.2.0+0d124ae85d.jar",
+          "modId": "fabric-resource-conditions-api-v1",
+          "name": "Fabric Resource Conditions API (v1)",
+          "version": "6.2.0+0d124ae85d",
+          "mixinConfigs": [
+            "fabric-resource-conditions-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-resource-loader-v0-3.3.27+4fc5413f5d.jar",
+          "modId": "fabric-resource-loader-v0",
+          "name": "Fabric Resource Loader (v0)",
+          "version": "3.3.27+4fc5413f5d",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-resource-loader-v1-3.1.0+5af7744b5d.jar",
+          "modId": "fabric-resource-loader-v1",
+          "name": "Fabric Resource Loader (v1)",
+          "version": "3.1.0+5af7744b5d",
+          "mixinConfigs": [
+            "fabric-resource-loader-v1.client.mixins.json",
+            "fabric-resource-loader-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-screen-api-v1-5.2.4+48607d035d.jar",
+          "modId": "fabric-screen-api-v1",
+          "name": "Fabric Screen API (v1)",
+          "version": "5.2.4+48607d035d",
+          "mixinConfigs": [
+            "fabric-screen-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-serialization-api-v1-2.0.7+74ed1ea55d.jar",
+          "modId": "fabric-serialization-api-v1",
+          "name": "Fabric Serialization API (v1)",
+          "version": "2.0.7+74ed1ea55d",
+          "mixinConfigs": [
+            "fabric-serialization-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-sound-api-v1-2.0.7+3434d6d95d.jar",
+          "modId": "fabric-sound-api-v1",
+          "name": "Fabric Sound API (v1)",
+          "version": "2.0.7+3434d6d95d",
+          "mixinConfigs": [
+            "fabric-sound-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-tag-api-v1-2.1.11+fcdff87f5d.jar",
+          "modId": "fabric-tag-api-v1",
+          "name": "Fabric Tag API (v1)",
+          "version": "2.1.11+fcdff87f5d",
+          "mixinConfigs": [
+            "fabric-tag-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-transfer-api-v1-8.0.25+fcdff87f5d.jar",
+          "modId": "fabric-transfer-api-v1",
+          "name": "Fabric Transfer API (v1)",
+          "version": "8.0.25+fcdff87f5d",
+          "mixinConfigs": [
+            "fabric-transfer-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-transitive-access-wideners-v1-8.1.17+e2f63d3e5d.jar",
+          "modId": "fabric-transitive-access-wideners-v1",
+          "name": "Fabric Transitive Access Wideners (v1)",
+          "version": "8.1.17+e2f63d3e5d",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 1502835589,
+      "modrinthHash": "8f8a23d6c9fbf7b075b31b4fb0a1007b0488d1d2"
+    },
+    {
+      "jarName": "fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
+      "modId": "fabric-language-kotlin",
+      "name": "Fabric Language Kotlin",
+      "version": "1.14.2+kotlin.2.4.21",
+      "mixinConfigs": [],
+      "jarJarMods": [
+        {
+          "jarName": "atomicfu-jvm-0.33.0.jar",
+          "modId": "org_jetbrains_kotlinx_atomicfu-jvm",
+          "name": "atomicfu-jvm",
+          "version": "0.33.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlin-reflect-2.4.21.jar",
+          "modId": "org_jetbrains_kotlin_kotlin-reflect",
+          "name": "kotlin-reflect",
+          "version": "2.4.21",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlin-stdlib-2.4.21.jar",
+          "modId": "org_jetbrains_kotlin_kotlin-stdlib",
+          "name": "kotlin-stdlib",
+          "version": "2.4.21",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlin-stdlib-jdk7-2.4.21.jar",
+          "modId": "org_jetbrains_kotlin_kotlin-stdlib-jdk7",
+          "name": "kotlin-stdlib-jdk7",
+          "version": "2.4.21",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlin-stdlib-jdk8-2.4.21.jar",
+          "modId": "org_jetbrains_kotlin_kotlin-stdlib-jdk8",
+          "name": "kotlin-stdlib-jdk8",
+          "version": "2.4.21",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlinx-coroutines-core-jvm-1.11.0.jar",
+          "modId": "org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm",
+          "name": "kotlinx-coroutines-core-jvm",
+          "version": "1.11.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlinx-coroutines-jdk8-1.11.0.jar",
+          "modId": "org_jetbrains_kotlinx_kotlinx-coroutines-jdk8",
+          "name": "kotlinx-coroutines-jdk8",
+          "version": "1.11.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlinx-datetime-jvm-0.8.0.jar",
+          "modId": "org_jetbrains_kotlinx_kotlinx-datetime-jvm",
+          "name": "kotlinx-datetime-jvm",
+          "version": "0.8.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlinx-io-bytestring-jvm-0.9.1.jar",
+          "modId": "org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm",
+          "name": "kotlinx-io-bytestring-jvm",
+          "version": "0.9.1",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlinx-io-core-jvm-0.9.1.jar",
+          "modId": "org_jetbrains_kotlinx_kotlinx-io-core-jvm",
+          "name": "kotlinx-io-core-jvm",
+          "version": "0.9.1",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlinx-serialization-cbor-jvm-1.11.0.jar",
+          "modId": "org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm",
+          "name": "kotlinx-serialization-cbor-jvm",
+          "version": "1.11.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlinx-serialization-core-jvm-1.11.0.jar",
+          "modId": "org_jetbrains_kotlinx_kotlinx-serialization-core-jvm",
+          "name": "kotlinx-serialization-core-jvm",
+          "version": "1.11.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "kotlinx-serialization-json-jvm-1.11.0.jar",
+          "modId": "org_jetbrains_kotlinx_kotlinx-serialization-json-jvm",
+          "name": "kotlinx-serialization-json-jvm",
+          "version": "1.11.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 2797485128,
+      "modrinthHash": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0"
+    },
+    {
+      "jarName": "fadeless-2.0.9-26.3.jar",
+      "modId": "fadeless",
+      "name": "Fadeless",
+      "version": "2.0.9-26.3",
+      "mixinConfigs": [
+        "fadeless.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "midnightlib-1.9.3+26.3-fabric.jar",
+          "modId": "midnightlib",
+          "name": "MidnightLib",
+          "version": "1.9.3",
+          "mixinConfigs": [
+            "midnightlib.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 1244580439,
+      "modrinthHash": "2caea3f75e9e4d9248e297dcb70525093d0af9d0"
+    },
+    {
+      "jarName": "FallingTree-26.3-25.jar",
+      "modId": "fallingtree",
+      "name": "FallingTree",
+      "version": "25",
+      "mixinConfigs": [
+        "fallingtree.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3798302957,
+      "modrinthHash": "9fd8df7ac38bc136e67119b1ec6109d24f71d07b"
+    },
+    {
+      "jarName": "fast-ip-ping-v1.0.12-mc26.3.jar",
+      "modId": "fastipping",
+      "name": "Fast IP Ping",
+      "version": "1.0.12",
+      "mixinConfigs": [
+        "fastipping.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 849425961,
+      "modrinthHash": "7db094c0a3f4c0d272d41c800838c57fe6bb823e"
+    },
+    {
+      "jarName": "ferritecore-9.0.0-fabric.jar",
+      "modId": "ferritecore",
+      "name": "FerriteCore",
+      "version": "9.0.0",
+      "mixinConfigs": [
+        "ferritecore.threaddetec.mixin.json",
+        "ferritecore.datacomponents.mixin.json",
+        "ferritecore.blockstatecache.mixin.json",
+        "ferritecore.accessors.mixin.json",
+        "ferritecore.fastmap.mixin.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2963382737,
+      "modrinthHash": "eac76ff0f3753422c61b2c44487d0d195d88d4bc"
+    },
+    {
+      "jarName": "ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
+      "modId": "forgeconfigapiport",
+      "name": "Forge Config API Port",
+      "version": "26.3.1",
+      "mixinConfigs": [
+        "forgeconfigapiport.fabric.mixins.json",
+        "forgeconfigapiport.common.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "core-3.8.4.jar",
+          "modId": "com_electronwill_night-config_core",
+          "name": "core",
+          "version": "3.8.4",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "toml-3.8.4.jar",
+          "modId": "com_electronwill_night-config_toml",
+          "name": "toml",
+          "version": "3.8.4",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3492800347,
+      "modrinthHash": "a0d802d2cb010a5054c72f1ccf248433b6e0bafb"
+    },
+    {
+      "jarName": "freecam-fabric-1.5.1%2Bmc26.3.jar",
+      "modId": "freecam",
+      "name": "Freecam",
+      "version": "1.5.1",
+      "mixinConfigs": [
+        "freecam-fabric.mixins.json",
+        "freecam-common.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "cloth-config-fabric-26.3.158.jar",
+          "modId": "cloth-config",
+          "name": "Cloth Config v26.3",
+          "version": "26.3.158",
+          "mixinConfigs": [],
+          "jarJarMods": [
+            {
+              "jarName": "basic-math-0.6.1.jar",
+              "modId": "cloth-basic-math",
+              "version": "0.6.1",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            }
+          ],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-api-base-2.0.6+fcdff87f02.jar",
+          "modId": "fabric-api-base",
+          "name": "Fabric API Base",
+          "version": "2.0.6+fcdff87f02",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-key-mapping-api-v1-2.0.8+3434d6d902.jar",
+          "modId": "fabric-key-mapping-api-v1",
+          "name": "Fabric Key Mapping API (v1)",
+          "version": "2.0.8+3434d6d902",
+          "mixinConfigs": [
+            "fabric-key-mapping-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-lifecycle-events-v1-4.1.9+ffef5f6702.jar",
+          "modId": "fabric-lifecycle-events-v1",
+          "name": "Fabric Lifecycle Events (v1)",
+          "version": "4.1.9+ffef5f6702",
+          "mixinConfigs": [
+            "fabric-lifecycle-events-v1.client.mixins.json",
+            "fabric-lifecycle-events-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-resource-loader-v1-3.0.4+fcdff87f02.jar",
+          "modId": "fabric-resource-loader-v1",
+          "name": "Fabric Resource Loader (v1)",
+          "version": "3.0.4+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-resource-loader-v1.client.mixins.json",
+            "fabric-resource-loader-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 144520230,
+      "modrinthHash": "507cb204ffc411c81f94c890370a54d04ff59efb"
+    },
+    {
+      "jarName": "fwa-26.3-1.3.4.jar",
+      "modId": "fwa",
+      "name": "Fancy World Animations",
+      "version": "1.3.4",
+      "mixinConfigs": [
+        "fwa.client.mixins.json",
+        "fwa.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 850109,
+      "modrinthHash": "7ffbd3b0e9105a777f33127d61107fdb1ed8d514"
+    },
+    {
+      "jarName": "fzzy_config-0.7.7%2Bfix3%2B26.3.jar",
+      "modId": "fzzy_config",
+      "name": "Fzzy Config",
+      "version": "0.7.7+fix3+26.3",
+      "mixinConfigs": [],
+      "jarJarMods": [
+        {
+          "jarName": "fabric-permissions-api-0.7.0.jar",
+          "modId": "fabric-permissions-api-v0",
+          "name": "fabric-permissions-api",
+          "version": "0.7.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "jankson-1.2.3.jar",
+          "modId": "blue_endless_jankson",
+          "name": "jankson",
+          "version": "1.2.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "tomlkt-jvm-0.3.7.jar",
+          "modId": "net_peanuuutz_tomlkt_tomlkt-jvm",
+          "name": "tomlkt-jvm",
+          "version": "0.3.7",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 4229460235,
+      "modrinthHash": "373b6365bb9f447d2810c151ec2f698ee789366f"
+    },
+    {
+      "jarName": "horseman-fabric-26.3-1.7.5.jar",
+      "modId": "horseman",
+      "name": "Horseman",
+      "version": "1.7.5",
+      "mixinConfigs": [
+        "horseman-common.mixins.json",
+        "horseman-fabric.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1663767083,
+      "modrinthHash": "5a95bafe86280d5b7cc65468e79098e45beeb9fa"
+    },
+    {
+      "jarName": "Iceberg-26.3-fabric-1.4.3.1.jar",
+      "modId": "iceberg",
+      "name": "Iceberg",
+      "version": "1.4.3.1",
+      "mixinConfigs": [
+        "iceberg.fabric.mixins.json",
+        "iceberg.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3308118486,
+      "modrinthHash": "e65d856fdfa925045b99283b60ba002dcca7e332"
+    },
+    {
+      "jarName": "ImmediatelyFast-Fabric-1.17.1%2B26.3.jar",
+      "modId": "immediatelyfast",
+      "name": "ImmediatelyFast",
+      "version": "1.17.1+26.3",
+      "mixinConfigs": [
+        "immediatelyfast-common.mixins.json",
+        "immediatelyfast-fabric.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3628926884,
+      "modrinthHash": "f565bbeb201f2305e81761429d3f1f47e1c3a321"
+    },
+    {
+      "jarName": "immersive-storms-1.8.0%2B26.3.jar",
+      "modId": "immersive-storms",
+      "name": "Immersive Storms",
+      "version": "1.8.0+26.3",
+      "mixinConfigs": [
+        "immersive-storms.mixins.json",
+        "immersive-storms.client.mixins.json",
+        "immersive-storms.compat.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1549068832,
+      "modrinthHash": "4a825c01ddc426db2275f71d7c687f3ced568f99"
+    },
+    {
+      "jarName": "ItemBorders-26.3-fabric-1.3.3.jar",
+      "modId": "itemborders",
+      "name": "Item Borders",
+      "version": "1.3.3",
+      "mixinConfigs": [
+        "itemborders.mixins.json",
+        "itemborders.fabric.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3910119373,
+      "modrinthHash": "9ef1cf7e86deae89425bdbbad10429eacc3246ff"
+    },
+    {
+      "jarName": "Ixeris-4.6.11-26.3-fabric.jar",
+      "modId": "ixeris",
+      "name": "Ixeris",
+      "version": "4.6.11+26.3-fabric",
+      "mixinConfigs": [
+        "ixeris.mixins.json",
+        "ixeris.core.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 876936650,
+      "modrinthHash": "c45c38e918fa8565abe03904d366faac7ec6b229"
+    },
+    {
+      "jarName": "jamlib-fabric-2.3.1%2B26.3.x.jar",
+      "modId": "jamlib",
+      "name": "JamLib",
+      "version": "2.3.1+26.3.x",
+      "mixinConfigs": [
+        "jamlib.fabric.mixins.json",
+        "jamlib.client.mixins.json",
+        "jamlib.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 985681170,
+      "modrinthHash": "e618db246e40fb685b237a613b58c68481f138f3"
+    },
+    {
+      "jarName": "lambdynamiclights-4.13.0%2B26.3.jar",
+      "modId": "lambdynlights",
+      "name": "LambDynamicLights",
+      "version": "4.13.0+26.3",
+      "mixinConfigs": [
+        "lambdynlights.mixins.json",
+        "lambdynlights.lightsource.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "lambdynamiclights-api-4.13.0+26.3.jar",
+          "modId": "lambdynlights_api",
+          "name": "LambDynamicLights (API)",
+          "version": "4.13.0+26.3",
+          "mixinConfigs": [],
+          "jarJarMods": [
+            {
+              "jarName": "yumi-commons-collections-2.0.0.jar",
+              "modId": "yumi_commons_collections",
+              "name": "Yumi Commons: Collections",
+              "version": "2.0.0",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "yumi-commons-core-2.0.0.jar",
+              "modId": "yumi_commons_core",
+              "name": "Yumi Commons: Core",
+              "version": "2.0.0",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "yumi-commons-event-2.0.0.jar",
+              "modId": "yumi_commons_event",
+              "name": "Yumi Commons: Event",
+              "version": "2.0.0",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            }
+          ],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "pridelib-1.8.0+26.3.jar",
+          "modId": "pride",
+          "name": "Pride Lib",
+          "version": "1.8.0+26.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "spruceui-12.0.0+26.3.jar",
+          "modId": "spruceui",
+          "name": "SpruceUI",
+          "version": "12.0.0+26.3",
+          "mixinConfigs": [
+            "spruceui.mixins.json",
+            "spruceui.fabric.mixins.json",
+            "spruceui.neoforge.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "yumi-mc-foundation-1.1.3+26.2.jar",
+          "modId": "yumi_mc_core",
+          "name": "Yumi Minecraft Libraries: Foundation",
+          "version": "1.1.3+26.2",
+          "mixinConfigs": [
+            "yumi_mc_core.mixins.json",
+            "yumi_mc_core.neoforge.mixins.json"
+          ],
+          "jarJarMods": [
+            {
+              "jarName": "yumi-commons-collections-2.0.0.jar",
+              "modId": "yumi_commons_collections",
+              "name": "Yumi Commons: Collections",
+              "version": "2.0.0",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "yumi-commons-core-2.0.0.jar",
+              "modId": "yumi_commons_core",
+              "name": "Yumi Commons: Core",
+              "version": "2.0.0",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "yumi-commons-event-2.0.0.jar",
+              "modId": "yumi_commons_event",
+              "name": "Yumi Commons: Event",
+              "version": "2.0.0",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            }
+          ],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3951184782,
+      "modrinthHash": "18c8ab40f03219bfcf809a83db6e3958ed8bb866"
+    },
+    {
+      "jarName": "light-overlay-2.13.0%2B26.3.jar",
+      "modId": "light-overlay",
+      "name": "Light Overlay",
+      "version": "2.13.0+26.3",
+      "mixinConfigs": [
+        "light-overlay.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4226237519,
+      "modrinthHash": "d4c232fb32c912bcc508f84c99599ce508a4e5a6"
+    },
+    {
+      "jarName": "lithium-fabric-0.26.2%2Bmc26.3.jar",
+      "modId": "lithium",
+      "name": "Lithium",
+      "version": "0.26.2+mc26.3",
+      "mixinConfigs": [
+        "lithium.mixins.json",
+        "lithium-fabric.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3983435421,
+      "modrinthHash": "dd5a4ec2c68d7601d8bce9076f789c55a5f8bef3"
+    },
+    {
+      "jarName": "modernfix-5.27.20-build.2.jar",
+      "modId": "modernfix",
+      "name": "ModernFix",
+      "version": "5.27.20-build.2",
+      "mixinConfigs": [
+        "modernfix-common.mixins.json",
+        "modernfix-fabric.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 314258406,
+      "modrinthHash": "b63337e801fbf2cb420a049d69220c56e083f514"
+    },
+    {
+      "jarName": "modmenu-21.0.0.jar",
+      "modId": "modmenu",
+      "name": "Mod Menu",
+      "version": "21.0.0",
+      "mixinConfigs": [
+        "mixins.modmenu.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "fabric-api-base-2.0.6+fcdff87f5d.jar",
+          "modId": "fabric-api-base",
+          "name": "Fabric API Base",
+          "version": "2.0.6+fcdff87f5d",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-key-mapping-api-v1-2.0.8+3434d6d95d.jar",
+          "modId": "fabric-key-mapping-api-v1",
+          "name": "Fabric Key Mapping API (v1)",
+          "version": "2.0.8+3434d6d95d",
+          "mixinConfigs": [
+            "fabric-key-mapping-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-lifecycle-events-v1-4.1.9+ffef5f675d.jar",
+          "modId": "fabric-lifecycle-events-v1",
+          "name": "Fabric Lifecycle Events (v1)",
+          "version": "4.1.9+ffef5f675d",
+          "mixinConfigs": [
+            "fabric-lifecycle-events-v1.client.mixins.json",
+            "fabric-lifecycle-events-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-resource-loader-v1-3.0.4+fcdff87f5d.jar",
+          "modId": "fabric-resource-loader-v1",
+          "name": "Fabric Resource Loader (v1)",
+          "version": "3.0.4+fcdff87f5d",
+          "mixinConfigs": [
+            "fabric-resource-loader-v1.client.mixins.json",
+            "fabric-resource-loader-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-screen-api-v1-5.2.4+48607d035d.jar",
+          "modId": "fabric-screen-api-v1",
+          "name": "Fabric Screen API (v1)",
+          "version": "5.2.4+48607d035d",
+          "mixinConfigs": [
+            "fabric-screen-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "placeholder-api-3.2.0+26.3.jar",
+          "modId": "placeholder-api",
+          "name": "Placeholder API",
+          "version": "3.2.0+26.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 109305423,
+      "modrinthHash": "66ec40f1cd0c037ddca2b5fc6b4b976d479c18e8"
+    },
+    {
+      "jarName": "moreculling-fabric-26.3-1.9.0.jar",
+      "modId": "moreculling",
+      "name": "More Culling",
+      "version": "1.9.0",
+      "mixinConfigs": [
+        "moreculling.mixins.json",
+        "moreculling.fabric.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "conditional-mixin-fabric-0.6.3.jar",
+          "modId": "conditional-mixin",
+          "name": "conditional mixin",
+          "version": "0.6.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3819687231,
+      "modrinthHash": "7308b0b0b6fffb0e076cabf97db7fc889d9ada68"
+    },
+    {
+      "jarName": "MouseTweaks-fabric-mc26.3-2.31.jar",
+      "modId": "mousetweaks",
+      "name": "Mouse Tweaks",
+      "version": "2.31",
+      "mixinConfigs": [
+        "mousetweaks.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2210300222,
+      "modrinthHash": "65c0f5588900e7ade476164ec4915bfab52c129a"
+    },
+    {
+      "jarName": "mru-1.0.45-26.3-fabric.jar",
+      "modId": "mru",
+      "name": "MRU",
+      "version": "1.0.45+26.3",
+      "mixinConfigs": [
+        "mru.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 10912091,
+      "modrinthHash": "16e1a68a934919e4d2f94fec33cad9b5f44e2d42"
+    },
+    {
+      "jarName": "no-enderman-grief-v3.1.1.jar",
+      "modId": "no_enderman_grief",
+      "name": "No Enderman Grief",
+      "version": "1-v3.1.1",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 2015608601,
+      "modrinthHash": "0637f78e1f13f47d83b292a6635c9ac9f07cd623"
+    },
+    {
+      "jarName": "overlaylib-0.12.1%2B26.3.jar",
+      "modId": "overlaylib",
+      "name": "OverlayLib",
+      "version": "0.12.1+26.3",
+      "mixinConfigs": [
+        "overlaylib.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4252270067,
+      "modrinthHash": "fcfc27e65d315e75e6cc03793b51e5e5f68d119a"
+    },
+    {
+      "jarName": "PacketFixer-fabric-3.3.6.jar",
+      "modId": "packetfixer",
+      "name": "Packet Fixer",
+      "version": "3.3.6",
+      "mixinConfigs": [
+        "packetfixer.mixins.json",
+        "packetfixer.fabric.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2464809197,
+      "modrinthHash": "a71fcdee677e23583da12b9237ab165ae7a0c8b0"
+    },
+    {
+      "jarName": "paginatedadvancements-2.9.0-26.3.jar",
+      "modId": "paginatedadvancements",
+      "name": "Paginated Advancements",
+      "version": "2.9.0+26.3",
+      "mixinConfigs": [
+        "paginatedadvancements.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 483868767,
+      "modrinthHash": "76a9a14faccc32368d6d58f4a48c05ea5bdbf3ae"
+    },
+    {
+      "jarName": "particle_core-0.3.3%2Bfix1%2B26.2.jar",
+      "modId": "particle_core",
+      "name": "Particle Core",
+      "version": "0.3.3+fix1+26.2",
+      "mixinConfigs": [
+        "particle_core.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "conditional-mixin-0.5.1.jar",
+          "modId": "conditional-mixin",
+          "name": "conditional mixin",
+          "version": "0.5.1",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 1162979568,
+      "modrinthHash": "1e04e1a40ea29c704c5ce008a8e737938a53a7f5"
+    },
+    {
+      "jarName": "placeholder-api-3.2.0+26.3.jar",
+      "modId": "placeholder-api",
+      "name": "Placeholder API",
+      "version": "3.2.0+26.3",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1566414799,
+      "modrinthHash": "4c455faa6333dbaef72cedbb91fe4a2a03176741"
+    },
+    {
+      "jarName": "polytone-26.3-6.8.6-fabric.jar",
+      "modId": "polytone",
+      "name": "Polytone",
+      "version": "26.3-6.8.6",
+      "mixinConfigs": [
+        "polytone.mixins.json",
+        "polytone-common.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "codecui-fabric-26.3-1.4.7.jar",
+          "modId": "codecui",
+          "name": "CodecUI",
+          "version": "26.3-1.4.7",
+          "mixinConfigs": [
+            "codecui.mixins.json",
+            "codecui-codec.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "exp4j-0.4.8.jar",
+          "modId": "net_objecthunter_exp4j",
+          "name": "exp4j",
+          "version": "0.4.8",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "nexp-1.2.1.jar",
+          "modId": "hollowpoint_nexp",
+          "name": "nexp",
+          "version": "1.2.1",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3843698222,
+      "modrinthHash": "8762bac6ce639a519884d8dd686ac78642329cca"
+    },
+    {
+      "jarName": "PresenceFootsteps-1.14.0%2B26.3.jar",
+      "modId": "presencefootsteps",
+      "name": "Presence Footsteps",
+      "version": "1.14.0+26.3",
+      "mixinConfigs": [
+        "presencefootsteps.mixin.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "kirin-1.22.2+26.3.jar",
+          "modId": "kirin",
+          "name": "Kirin UI",
+          "version": "1.22.2+26.3",
+          "mixinConfigs": [
+            "kirin.mixin.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 271605806,
+      "modrinthHash": "2747a6c39d42ef4024a26bb43fc17be5f1eb86b5"
+    },
+    {
+      "jarName": "Prism-26.3-fabric-1.1.3.jar",
+      "modId": "prism",
+      "name": "root project \u0027Prism\u0027",
+      "version": "1.1.3",
+      "mixinConfigs": [
+        "prism.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1895380527,
+      "modrinthHash": "91852e4f48ccc0bffe216ba000115c10a4afd84a"
+    },
+    {
+      "jarName": "punchy-3.2a-fabric-26.3.jar",
+      "modId": "punchy",
+      "name": "Punchy",
+      "version": "3.2a",
+      "mixinConfigs": [
+        "punchy.fabric.mixins.json",
+        "punchy.mixins.json",
+        "punchy.compat.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4017954141,
+      "modrinthHash": "88b1c00d2bacfbe2dcd0e2badbd1a1785c26ba6d"
+    },
+    {
+      "jarName": "reeses-sodium-options-fabric-2.2.6-beta.1%2Bmc26.3.jar",
+      "modId": "reeses-sodium-options",
+      "name": "Reese\u0027s Sodium Options",
+      "version": "2.2.6-beta.1+mc26.3",
+      "mixinConfigs": [
+        "reeses-sodium-options.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1654166308,
+      "modrinthHash": "7c738d13e66a79f369349f99b77cff5cf45b1526"
+    },
+    {
+      "jarName": "ResourcefulConfig-6.0.2.jar",
+      "modId": "resourcefulconfig",
+      "name": "Resourcefulconfig",
+      "version": "6.0.2",
+      "mixinConfigs": [
+        "resourcefulconfig.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 358996461,
+      "modrinthHash": "c66b02799463e57baf8c9fa8979b2cf167e284b8"
+    },
+    {
+      "jarName": "rightclickharvest-fabric-4.6.2+26.3.x.jar",
+      "modId": "rightclickharvest",
+      "name": "Right Click Harvest",
+      "version": "4.6.2+26.3.x",
+      "mixinConfigs": [
+        "rightclickharvest.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3211208472,
+      "modrinthHash": "980234046f202dc3890c499f1c7378714c3ff511"
+    },
+    {
+      "jarName": "ScalableLux-fabric-mc26.3-0.3.0-alpha.0.6-all.jar",
+      "modId": "scalablelux",
+      "name": "ScalableLux",
+      "version": "0.3.0-alpha.0.6+26.3",
+      "mixinConfigs": [
+        "scalablelux.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3201856799,
+      "modrinthHash": "d51dcbe901452a1cb378139ca351009254e7ab0d"
+    },
+    {
+      "jarName": "smoothscrolling-26.3-Fabric-1.1.0.jar",
+      "modId": "smoothscrolling",
+      "name": "Smooth Scrolling Reforged",
+      "version": "1.1.0",
+      "mixinConfigs": [
+        "smoothscrolling.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2500298374,
+      "modrinthHash": "21f88d1879df3c6811208c37d962101d583d711e"
+    },
+    {
+      "jarName": "sodium-extra-fabric-0.9.4%2Bmc26.3.jar",
+      "modId": "sodium-extra",
+      "name": "Sodium Extra",
+      "version": "0.9.4+mc26.3",
+      "mixinConfigs": [
+        "sodium-extra.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "greenlight-api-0.1.0+mc26.3.jar",
+          "modId": "me_flashyreese_mods_greenlight-api",
+          "name": "greenlight-api",
+          "version": "0.1.0+mc26.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 464294408,
+      "modrinthHash": "ff2056f222b751fe161123e71e55afd5b2f41da4"
+    },
+    {
+      "jarName": "sodium-fabric-0.9.3-beta.1%2Bmc26.3.jar",
+      "modId": "sodium",
+      "name": "Sodium",
+      "version": "0.9.3-beta.1+mc26.3",
+      "mixinConfigs": [
+        "sodium-frapi.mixins.json",
+        "sodium-fabric.mixins.json",
+        "sodium-common.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "fabric-api-base-2.0.6+fcdff87f02.jar",
+          "modId": "fabric-api-base",
+          "name": "Fabric API Base",
+          "version": "2.0.6+fcdff87f02",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-block-getter-api-v2-2.0.9+3434d6d902.jar",
+          "modId": "fabric-block-getter-api-v2",
+          "name": "Fabric BlockGetter API (v2)",
+          "version": "2.0.9+3434d6d902",
+          "mixinConfigs": [
+            "fabric-block-getter-api-v2.client.mixins.json",
+            "fabric-block-getter-api-v2.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-lifecycle-events-v1-4.1.9+ffef5f6702.jar",
+          "modId": "fabric-lifecycle-events-v1",
+          "name": "Fabric Lifecycle Events (v1)",
+          "version": "4.1.9+ffef5f6702",
+          "mixinConfigs": [
+            "fabric-lifecycle-events-v1.client.mixins.json",
+            "fabric-lifecycle-events-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-renderer-api-v1-17.0.14+2ce735b802.jar",
+          "modId": "fabric-renderer-api-v1",
+          "name": "Fabric Renderer API (v1)",
+          "version": "17.0.14+2ce735b802",
+          "mixinConfigs": [
+            "fabric-renderer-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-rendering-fluids-v1-6.0.6+3434d6d902.jar",
+          "modId": "fabric-rendering-fluids-v1",
+          "name": "Fabric Rendering Fluids (v1)",
+          "version": "6.0.6+3434d6d902",
+          "mixinConfigs": [
+            "fabric-rendering-fluids-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-rendering-v1-27.0.14+901a437c02.jar",
+          "modId": "fabric-rendering-v1",
+          "name": "Fabric Rendering (v1)",
+          "version": "27.0.14+901a437c02",
+          "mixinConfigs": [
+            "fabric-rendering-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-resource-loader-v0-3.3.26+4fc5413f02.jar",
+          "modId": "fabric-resource-loader-v0",
+          "name": "Fabric Resource Loader (v0)",
+          "version": "3.3.26+4fc5413f02",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-resource-loader-v1-3.0.4+fcdff87f02.jar",
+          "modId": "fabric-resource-loader-v1",
+          "name": "Fabric Resource Loader (v1)",
+          "version": "3.0.4+fcdff87f02",
+          "mixinConfigs": [
+            "fabric-resource-loader-v1.client.mixins.json",
+            "fabric-resource-loader-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "fabric-transitive-access-wideners-v1-8.1.16+52268a0e02.jar",
+          "modId": "fabric-transitive-access-wideners-v1",
+          "name": "Fabric Transitive Access Wideners (v1)",
+          "version": "8.1.16+52268a0e02",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 1135191917,
+      "modrinthHash": "1e6aec741b4134258ba1d7d458bae96a2e8e187e"
+    },
+    {
+      "jarName": "sounds-2.6.0%2B26.3-fabric.jar",
+      "modId": "sounds",
+      "name": "Sounds",
+      "version": "2.6.0",
+      "mixinConfigs": [
+        "sounds.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2602269694,
+      "modrinthHash": "77a7f6a76045979687f60cdf3766767ff0d1a977"
+    },
+    {
+      "jarName": "spatial-gui-1.10.1-26.3-fabric.jar",
+      "modId": "spatial_gui",
+      "name": "Spatial GUI",
+      "version": "1.10.1",
+      "mixinConfigs": [
+        "spatial-gui.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3502349750,
+      "modrinthHash": "ba80b327d851a7de20d1f7cf460f14fac08a4fc1"
+    },
+    {
+      "jarName": "structure_layout_optimizer-1.1.4%2B26.3-fabric.jar",
+      "modId": "structure_layout_optimizer",
+      "name": "Structure Layout Optimizer",
+      "version": "1.1.4+26.3-fabric",
+      "mixinConfigs": [
+        "structure_layout_optimizer.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2892555238,
+      "modrinthHash": "ce6a03a927297a5441dfa239bf2d6d804931530a"
+    },
+    {
+      "jarName": "supermartijn642configlib-1.1.8a-fabric-mc26.3.jar",
+      "modId": "supermartijn642configlib",
+      "name": "SuperMartijn642\u0027s Config Library",
+      "version": "1.1.8+a",
+      "mixinConfigs": [
+        "supermartijn642configlib.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1481244643,
+      "modrinthHash": "4460d7fde6244e7e540d0794691e987371963526"
+    },
+    {
+      "jarName": "Tiny-Item-Animations-9minecraft-Mod-Fabric-26.3.jar",
+      "modId": "tia",
+      "name": "Tiny Item Animations 9minecraft Mod",
+      "version": "26.3.0",
+      "mixinConfigs": [
+        "tia.mixins.json",
+        "tia.fabric.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1920797461,
+      "modrinthHash": "138dfa8d2fd203f70e2900b5dfb5f940fcc8adee"
+    },
+    {
+      "jarName": "UnboundThirdPerson-mc26.3-v1.0.6-fabric.jar",
+      "modId": "unbound_third_person",
+      "name": "Unbound Third Person",
+      "version": "1.0.6",
+      "mixinConfigs": [
+        "unbound_third_person.client.mixins.json",
+        "unbound_third_person.mixins.json",
+        "unbound_third_person.neoforge.mixins.json",
+        "fabric_unbound_third_person.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1827972193,
+      "modrinthHash": "603a64e8884a1cd53a406a46cc0d5621ad7e590a"
+    },
+    {
+      "jarName": "vanilla-refresh-1.4.32.jar",
+      "modId": "mr_vanilla_refresh",
+      "name": "Vanilla Refresh",
+      "version": "1.4.32",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 549550039,
+      "modrinthHash": "1383eee85ba236c949774665a53a1a1dc9194371"
+    },
+    {
+      "jarName": "vmp-fabric-mc26.3-0.2.0%2Bbeta.7.238-all.jar",
+      "modId": "vmp",
+      "name": "Very Many Players",
+      "version": "0.2.0+beta.7.238+26.3",
+      "mixinConfigs": [
+        "vmp.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "asyncutil-0.1.0.jar",
+          "modId": "com_ibm_async_asyncutil",
+          "name": "asyncutil",
+          "version": "0.1.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 2793558688,
+      "modrinthHash": "ef7581bcd175eda07e2ebff0ddfd3094aa36026b"
+    },
+    {
+      "jarName": "xaeroworldmap-fabric-26.3-1.47.2.jar",
+      "modId": "xaeroworldmap",
+      "name": "Xaero\u0027s World Map",
+      "version": "1.47.2",
+      "mixinConfigs": [
+        "xaeroworldmap.mixins.json",
+        "xaeroworldmap.fabric.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "xaerolib-fabric-26.3-1.8.5.jar",
+          "modId": "xaerolib",
+          "name": "XaeroLib",
+          "version": "1.8.5",
+          "mixinConfigs": [
+            "xaerolib.fabric.mixins.json",
+            "xaerolib.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 236898736,
+      "modrinthHash": "1282302b6c92050cfab7c1db45cf3d92d9a331c5"
+    },
+    {
+      "jarName": "yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
+      "modId": "yet_another_config_lib_v3",
+      "name": "YetAnotherConfigLib",
+      "version": "3.9.7+26.3-fabric",
+      "mixinConfigs": [
+        "yacl.mixins.json",
+        "yacl-fabric.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "common-image-3.12.0.jar",
+          "modId": "com_twelvemonkeys_common_common-image",
+          "name": "common-image",
+          "version": "3.12.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "common-io-3.12.0.jar",
+          "modId": "com_twelvemonkeys_common_common-io",
+          "name": "common-io",
+          "version": "3.12.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "common-lang-3.12.0.jar",
+          "modId": "com_twelvemonkeys_common_common-lang",
+          "name": "common-lang",
+          "version": "3.12.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "gson-0.2.1.jar",
+          "modId": "org_quiltmc_parsers_gson",
+          "name": "gson",
+          "version": "0.2.1",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "imageio-core-3.12.0.jar",
+          "modId": "com_twelvemonkeys_imageio_imageio-core",
+          "name": "imageio-core",
+          "version": "3.12.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "imageio-metadata-3.12.0.jar",
+          "modId": "com_twelvemonkeys_imageio_imageio-metadata",
+          "name": "imageio-metadata",
+          "version": "3.12.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "imageio-webp-3.12.0.jar",
+          "modId": "com_twelvemonkeys_imageio_imageio-webp",
+          "name": "imageio-webp",
+          "version": "3.12.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "json-0.2.1.jar",
+          "modId": "org_quiltmc_parsers_json",
+          "name": "json",
+          "version": "0.2.1",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 2332865098,
+      "modrinthHash": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d"
+    },
+    {
+      "jarName": "zconfig-1.0.0%2B26.x.jar",
+      "modId": "zconfig",
+      "name": "ZConfig",
+      "version": "1.0.0+26.x",
+      "mixinConfigs": [],
+      "jarJarMods": [
+        {
+          "jarName": "core-3.8.3.jar",
+          "modId": "com_electronwill_night-config_core",
+          "name": "core",
+          "version": "3.8.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "toml-3.8.3.jar",
+          "modId": "com_electronwill_night-config_toml",
+          "name": "toml",
+          "version": "3.8.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 1511252363,
+      "modrinthHash": "91dab4f25559cf79d493177fbe0a50c4083a27cb"
+    },
+    {
+      "jarName": "zfastnoise-1.1.1%2B26.3.jar",
+      "modId": "zfastnoise",
+      "name": "Fast Noise",
+      "version": "1.1.1+26.3",
+      "mixinConfigs": [
+        "zfastnoise.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "zfastnoise-ocl-1.0.0-beta.1+26.3.jar",
+          "modId": "zfastnoise-ocl",
+          "name": "Fast Noise Ocl Integration",
+          "version": "1.0.0-beta.1+26.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3669421332,
+      "modrinthHash": "f440a683630858b8d4d69a170eae4428e0e5af51"
+    },
+    {
+      "jarName": "zoomify-2.17.0%2Bmc26.3-universal.jar",
+      "modId": "zoomify",
+      "name": "Zoomify",
+      "version": "2.17.0+mc26.3",
+      "mixinConfigs": [
+        "zoomify.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4181508137,
+      "modrinthHash": "7f18090fea4a2ddae01e032d09629d14fa381d3f"
+    }
+  ]
+}

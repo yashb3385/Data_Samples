@@ -1,0 +1,9 @@
+{
+  "id" : "d7ed1c903c5f4a17ab0c7ff49ff80655",
+  "name" : "FreeCamera",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc5NTAxNTU2NDg3NCwKICAicHJvZmlsZUlkIiA6ICJkN2VkMWM5MDNjNWY0YTE3YWIwYzdmZjQ5ZmY4MDY1NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJGcmVlQ2FtZXJhIiwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2VlZTUyMjYxMTAwNWFjZjI1NmRiZDE1MmU5OTJjNjBjMGJiNzk3OGNiMGYzMTI3ODA3NzAwZTQ3OGFkOTc2NjQiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+  } ],
+  "profileActions" : [ ]
+}

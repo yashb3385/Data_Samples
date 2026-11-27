@@ -1,0 +1,1 @@
+{"fileSize":32477,"lastModifiedMillis":1794476854913,"mod":{"jarName":"PacketFixer-fabric-3.3.6.jar","modId":"packetfixer","name":"Packet Fixer","version":"3.3.6","mixinConfigs":["packetfixer.mixins.json","packetfixer.fabric.mixins.json"],"jarJarMods":[],"curseForgeHash":2464809197,"modrinthHash":"a71fcdee677e23583da12b9237ab165ae7a0c8b0"}}

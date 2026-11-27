@@ -1,0 +1,15 @@
+/time set day
+/locate biome minecraft:cherry_grove
+/tp @s 360 133 -1521
+/time set day
+/locate biome minecraft:swamp
+/tp @s 1129 119 -2127
+/kill
+/time set day
+/weather clear
+/time set night
+/time set day
+/time set night
+/time set day
+/time set noon
+/time set day
